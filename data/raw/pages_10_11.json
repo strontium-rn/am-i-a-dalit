@@ -1,0 +1,1600 @@
+{
+ "pages": [
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "gazette_page_ne": "१३"
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "gazette_page_ne": "१४"
+  }
+ ],
+ "headings": [
+  {
+   "pdf_page": 10,
+   "ne": "खण्ड ७६) संख्या ३६ नेपाल राजपत्र भाग ५ मिति २०८३।०६।०८",
+   "en": "Volume 76) Number 36, Nepal Gazette Part 5, Date 2083/06/08 (running header)"
+  },
+  {
+   "pdf_page": 10,
+   "ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "en": "(B) List of surnames used by the Madhesi Dalit community (parent heading, printed on PDF page 8; groups 10-21 on these pages continue it)"
+  },
+  {
+   "pdf_page": 10,
+   "ne": "(१०) खटिक समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(10) Surnames used by the Khatik community"
+  },
+  {
+   "pdf_page": 10,
+   "ne": "(११) नटुवा समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(11) Surnames used by the Natuwa community"
+  },
+  {
+   "pdf_page": 10,
+   "ne": "(१२) ढाँडी समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(12) Surnames used by the Dhandi community"
+  },
+  {
+   "pdf_page": 10,
+   "ne": "(१३) चिडिमार समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(13) Surnames used by the Chidimar community"
+  },
+  {
+   "pdf_page": 10,
+   "ne": "(१४) ककैहिया समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(14) Surnames used by the Kakaihiya community"
+  },
+  {
+   "pdf_page": 10,
+   "ne": "(१५) कलर समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(15) Surnames used by the Kalar community"
+  },
+  {
+   "pdf_page": 10,
+   "ne": "(१६) धन्का समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(16) Surnames used by the Dhanka community"
+  },
+  {
+   "pdf_page": 10,
+   "ne": "(१७) पासी समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(17) Surnames used by the Pasi community"
+  },
+  {
+   "pdf_page": 10,
+   "ne": "(१८) मेस्तर समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(18) Surnames used by the Mestar community"
+  },
+  {
+   "pdf_page": 10,
+   "ne": "(१९) सरभङ्ग समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(19) Surnames used by the Sarbhang community (continues on PDF page 11, serials 11-13)"
+  },
+  {
+   "pdf_page": 11,
+   "ne": "खण्ड ७६) संख्या ३६ नेपाल राजपत्र भाग ५ मिति २०८३।०६।०८",
+   "en": "Volume 76) Number 36, Nepal Gazette Part 5, Date 2083/06/08 (running header)"
+  },
+  {
+   "pdf_page": 11,
+   "ne": "(२०) उरौव समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(20) Surnames used by the Uraon (Urau) community"
+  },
+  {
+   "pdf_page": 11,
+   "ne": "(२१) मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू :-",
+   "en": "(21) Surnames of Dalit communities, used by the Madhesi Dalit community, that coincide with the surnames of non-Dalits"
+  }
+ ],
+ "notes": "PDF pages 10-11 contain NO operative closing clauses (no rules on how the list is to be used, no provision for unlisted surnames, no eligibility text). After the last table (group 21) the only non-table text is the signature block. Signature block (PDF p.11, gazette p.14): 'By order, Krishna Bahadur Raut, Secretary to the Government of Nepal.' Footer printed on every page (light grey): 'Authenticity becomes valid only after certification by the Department of Printing.' Background watermark: 'मुद्रण विभाग, सिंहदरबार' = 'Department of Printing, Singha Durbar'. Gazette page numbers: PDF p.10 = १३ (13), PDF p.11 = १४ (14). Group 19 (Sarbhang) spans both pages: serials 1-10 on p.10, 11-13 on p.11. Serials restart at 1 for every community group. Group 21 is not a caste/community but a cross-cutting list of 42 surnames used by Madhesi Dalits that are also used by non-Dalits.",
+ "notes_ne": "आज्ञाले,\nकृष्णबहादुर राउत\nनेपाल सरकारको सचिव ।\n\n[पाद टिप्पणी] आधिकारिकता मुद्रण विभागबाट प्रमाणित गरिएपछि मात्र लागु हुनेछ।\n[वाटरमार्क] मुद्रण विभाग, सिंहदरबार",
+ "entries": [
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Khatik",
+   "community_ne": "खटिक",
+   "serial": 1,
+   "ne": "कोली",
+   "en": "Koli",
+   "variants": [
+    "Kolee"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Khatik",
+   "community_ne": "खटिक",
+   "serial": 2,
+   "ne": "खटिक",
+   "en": "Khatik",
+   "variants": [
+    "Khatick"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Khatik",
+   "community_ne": "खटिक",
+   "serial": 3,
+   "ne": "सोनकर",
+   "en": "Sonkar",
+   "variants": []
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Khatik",
+   "community_ne": "खटिक",
+   "serial": 4,
+   "ne": "सोनखर",
+   "en": "Sonkhar",
+   "variants": []
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Natuwa",
+   "community_ne": "नटुवा",
+   "serial": 1,
+   "ne": "नटुवा",
+   "en": "Natuwa",
+   "variants": [
+    "Natua",
+    "Natuwaa"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Natuwa",
+   "community_ne": "नटुवा",
+   "serial": 2,
+   "ne": "नेटुवा",
+   "en": "Netuwa",
+   "variants": [
+    "Netua"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Dhandi",
+   "community_ne": "ढाँडी",
+   "serial": 1,
+   "ne": "ढाँडी",
+   "en": "Dhandi",
+   "variants": [
+    "Dhaandi",
+    "Dhadi"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Chidimar",
+   "community_ne": "चिडिमार",
+   "serial": 1,
+   "ne": "करौरीया",
+   "en": "Karauriya",
+   "variants": [
+    "Karouriya",
+    "Karauria"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Chidimar",
+   "community_ne": "चिडिमार",
+   "serial": 2,
+   "ne": "चिडिमार",
+   "en": "Chidimar",
+   "variants": [
+    "Chirimar",
+    "Chidimaar"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Chidimar",
+   "community_ne": "चिडिमार",
+   "serial": 3,
+   "ne": "चिडिहार",
+   "en": "Chidihar",
+   "variants": [
+    "Chirihar"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Chidimar",
+   "community_ne": "चिडिमार",
+   "serial": 4,
+   "ne": "बखु",
+   "en": "Bakhu",
+   "variants": []
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Chidimar",
+   "community_ne": "चिडिमार",
+   "serial": 5,
+   "ne": "बहेलिया",
+   "en": "Baheliya",
+   "variants": [
+    "Bahelia"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Chidimar",
+   "community_ne": "चिडिमार",
+   "serial": 6,
+   "ne": "सरनरिया",
+   "en": "Saranariya",
+   "variants": [
+    "Sarnariya",
+    "Saranaria"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Chidimar",
+   "community_ne": "चिडिमार",
+   "serial": 7,
+   "ne": "सरनेरिया",
+   "en": "Saraneriya",
+   "variants": [
+    "Sarneriya",
+    "Saraneria"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Kakaihiya",
+   "community_ne": "ककैहिया",
+   "serial": 1,
+   "ne": "ककैहिया",
+   "en": "Kakaihiya",
+   "variants": [
+    "Kakaihia",
+    "Kakehiya"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Kakaihiya",
+   "community_ne": "ककैहिया",
+   "serial": 2,
+   "ne": "राय",
+   "en": "Ray",
+   "variants": [
+    "Rai",
+    "Raya"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Kalar",
+   "community_ne": "कलर",
+   "serial": 1,
+   "ne": "कलर",
+   "en": "Kalar",
+   "variants": []
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Kalar",
+   "community_ne": "कलर",
+   "serial": 2,
+   "ne": "विकाउ",
+   "en": "Bikau",
+   "variants": [
+    "Vikau",
+    "Bikaau"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Kalar",
+   "community_ne": "कलर",
+   "serial": 3,
+   "ne": "सरवरिया",
+   "en": "Sarwariya",
+   "variants": [
+    "Sarbariya",
+    "Sarvariya",
+    "Sarwaria"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Dhanka",
+   "community_ne": "धन्का",
+   "serial": 1,
+   "ne": "धनिकार",
+   "en": "Dhanikar",
+   "variants": [
+    "Dhanikaar"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Dhanka",
+   "community_ne": "धन्का",
+   "serial": 2,
+   "ne": "धन्का",
+   "en": "Dhanka",
+   "variants": [
+    "Dhankaa"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Dhanka",
+   "community_ne": "धन्का",
+   "serial": 3,
+   "ne": "धरिक",
+   "en": "Dharik",
+   "variants": []
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Dhanka",
+   "community_ne": "धन्का",
+   "serial": 4,
+   "ne": "बाँसफोर",
+   "en": "Bansfor",
+   "variants": [
+    "Banshphor",
+    "Baansphor",
+    "Bansphor"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Pasi",
+   "community_ne": "पासी",
+   "serial": 1,
+   "ne": "तरसुहिया",
+   "en": "Tarsuhiya",
+   "variants": [
+    "Tarasuhiya",
+    "Tarsuhia"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Pasi",
+   "community_ne": "पासी",
+   "serial": 2,
+   "ne": "ताडीवान",
+   "en": "Tadiwan",
+   "variants": [
+    "Tarivan",
+    "Tadiban",
+    "Tadivan"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Pasi",
+   "community_ne": "पासी",
+   "serial": 3,
+   "ne": "परासर",
+   "en": "Parasar",
+   "variants": [
+    "Parashar"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Pasi",
+   "community_ne": "पासी",
+   "serial": 4,
+   "ne": "पसिहा",
+   "en": "Pasiha",
+   "variants": []
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Pasi",
+   "community_ne": "पासी",
+   "serial": 5,
+   "ne": "पासवान",
+   "en": "Paswan",
+   "variants": [
+    "Paswaan",
+    "Pasvan",
+    "Pasban"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Pasi",
+   "community_ne": "पासी",
+   "serial": 6,
+   "ne": "पासी",
+   "en": "Pasi",
+   "variants": [
+    "Paasi",
+    "Passi"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Pasi",
+   "community_ne": "पासी",
+   "serial": 7,
+   "ne": "सूर्या",
+   "en": "Surya",
+   "variants": [
+    "Suryaa",
+    "Sooryaa"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Mestar",
+   "community_ne": "मेस्तर",
+   "serial": 1,
+   "ne": "जम्दार",
+   "en": "Jamdar",
+   "variants": [
+    "Jamdaar"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Mestar",
+   "community_ne": "मेस्तर",
+   "serial": 2,
+   "ne": "बालमिकी",
+   "en": "Balmiki",
+   "variants": [
+    "Valmiki",
+    "Baalmiki"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Mestar",
+   "community_ne": "मेस्तर",
+   "serial": 3,
+   "ne": "बाल्मिकी",
+   "en": "Balmiki",
+   "variants": [
+    "Valmiki",
+    "Baalmiki"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Mestar",
+   "community_ne": "मेस्तर",
+   "serial": 4,
+   "ne": "भंगी",
+   "en": "Bhangi",
+   "variants": []
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Mestar",
+   "community_ne": "मेस्तर",
+   "serial": 5,
+   "ne": "मंगी",
+   "en": "Mangi",
+   "variants": []
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Mestar",
+   "community_ne": "मेस्तर",
+   "serial": 6,
+   "ne": "मङ्गी",
+   "en": "Mangi",
+   "variants": []
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Mestar",
+   "community_ne": "मेस्तर",
+   "serial": 7,
+   "ne": "मेस्तर",
+   "en": "Mestar",
+   "variants": [
+    "Mester"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Mestar",
+   "community_ne": "मेस्तर",
+   "serial": 8,
+   "ne": "मेहतर",
+   "en": "Mehtar",
+   "variants": [
+    "Mehatar"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Mestar",
+   "community_ne": "मेस्तर",
+   "serial": 9,
+   "ne": "मेहतरनी",
+   "en": "Mehtarni",
+   "variants": [
+    "Mehatarani",
+    "Mehtarani"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Mestar",
+   "community_ne": "मेस्तर",
+   "serial": 10,
+   "ne": "राम",
+   "en": "Ram",
+   "variants": [
+    "Raam"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Mestar",
+   "community_ne": "मेस्तर",
+   "serial": 11,
+   "ne": "हलखोर",
+   "en": "Halkhor",
+   "variants": [
+    "Halakhor"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Mestar",
+   "community_ne": "मेस्तर",
+   "serial": 12,
+   "ne": "हलालखोर",
+   "en": "Halalkhor",
+   "variants": [
+    "Halaalkhor"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Sarbhang",
+   "community_ne": "सरभङ्ग",
+   "serial": 1,
+   "ne": "कलर",
+   "en": "Kalar",
+   "variants": []
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Sarbhang",
+   "community_ne": "सरभङ्ग",
+   "serial": 2,
+   "ne": "गोराई",
+   "en": "Gorai",
+   "variants": [
+    "Goraai"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Sarbhang",
+   "community_ne": "सरभङ्ग",
+   "serial": 3,
+   "ne": "गोसाई",
+   "en": "Gosai",
+   "variants": [
+    "Gosain",
+    "Goshai",
+    "Gosaai"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Sarbhang",
+   "community_ne": "सरभङ्ग",
+   "serial": 4,
+   "ne": "धामी",
+   "en": "Dhami",
+   "variants": [
+    "Dhaami"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Sarbhang",
+   "community_ne": "सरभङ्ग",
+   "serial": 5,
+   "ne": "नट",
+   "en": "Nat",
+   "variants": [
+    "Natt"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Sarbhang",
+   "community_ne": "सरभङ्ग",
+   "serial": 6,
+   "ne": "निष्कार",
+   "en": "Nishkar",
+   "variants": [
+    "Niskar",
+    "Nishkaar"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Sarbhang",
+   "community_ne": "सरभङ्ग",
+   "serial": 7,
+   "ne": "बाँतर",
+   "en": "Bantar",
+   "variants": [
+    "Baantar"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Sarbhang",
+   "community_ne": "सरभङ्ग",
+   "serial": 8,
+   "ne": "सतनरिया",
+   "en": "Satnariya",
+   "variants": [
+    "Satanariya",
+    "Satnaria"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Sarbhang",
+   "community_ne": "सरभङ्ग",
+   "serial": 9,
+   "ne": "सरदार",
+   "en": "Sardar",
+   "variants": [
+    "Sardaar"
+   ]
+  },
+  {
+   "pdf_page": 10,
+   "gazette_page": 13,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Sarbhang",
+   "community_ne": "सरभङ्ग",
+   "serial": 10,
+   "ne": "सरभङ्ग",
+   "en": "Sarbhang",
+   "variants": [
+    "Sarbhanga",
+    "Sarabhang"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Sarbhang (continued)",
+   "community_ne": "सरभङ्ग",
+   "serial": 11,
+   "ne": "सरभोग",
+   "en": "Sarbhog",
+   "variants": [
+    "Sarabhog"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Sarbhang (continued)",
+   "community_ne": "सरभङ्ग",
+   "serial": 12,
+   "ne": "सरभोर",
+   "en": "Sarbhor",
+   "variants": [
+    "Sarabhor"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Sarbhang (continued)",
+   "community_ne": "सरभङ्ग",
+   "serial": 13,
+   "ne": "सरवरीया",
+   "en": "Sarwariya",
+   "variants": [
+    "Sarbariya",
+    "Sarvariya",
+    "Sarwaria"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Uraon",
+   "community_ne": "उरौव",
+   "serial": 1,
+   "ne": "उरौव",
+   "en": "Uraon",
+   "variants": [
+    "Urau",
+    "Uraw",
+    "Oraon",
+    "Urauv"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Uraon",
+   "community_ne": "उरौव",
+   "serial": 2,
+   "ne": "ढाँगर",
+   "en": "Dhangar",
+   "variants": [
+    "Dhaangar",
+    "Dhagar"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Uraon",
+   "community_ne": "उरौव",
+   "serial": 3,
+   "ne": "नट",
+   "en": "Nat",
+   "variants": [
+    "Natt"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Uraon",
+   "community_ne": "उरौव",
+   "serial": 4,
+   "ne": "बरही",
+   "en": "Barhi",
+   "variants": [
+    "Barahi"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Uraon",
+   "community_ne": "उरौव",
+   "serial": 5,
+   "ne": "बैज",
+   "en": "Baij",
+   "variants": [
+    "Baiz"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Uraon",
+   "community_ne": "उरौव",
+   "serial": 6,
+   "ne": "बैध",
+   "en": "Baidh",
+   "variants": [
+    "Vaidh",
+    "Baidya"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 1,
+   "ne": "गौतम",
+   "en": "Gautam",
+   "variants": [
+    "Gotam",
+    "Gautum"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 2,
+   "ne": "चौधरी",
+   "en": "Chaudhary",
+   "variants": [
+    "Chaudhari",
+    "Choudhary",
+    "Chaudhry"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 3,
+   "ne": "जमिदार",
+   "en": "Jamidar",
+   "variants": [
+    "Zamindar",
+    "Jamindar"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 4,
+   "ne": "ज्योति",
+   "en": "Jyoti",
+   "variants": [
+    "Jyotee"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 5,
+   "ne": "दास",
+   "en": "Das",
+   "variants": [
+    "Dass",
+    "Daas"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 6,
+   "ne": "धागड",
+   "en": "Dhagad",
+   "variants": [
+    "Dhangad",
+    "Dhagar"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 7,
+   "ne": "धानुक",
+   "en": "Dhanuk",
+   "variants": [
+    "Dhaanuk"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 8,
+   "ne": "धामी",
+   "en": "Dhami",
+   "variants": [
+    "Dhaami"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 9,
+   "ne": "नुनीया",
+   "en": "Nuniya",
+   "variants": [
+    "Nunia",
+    "Nuniyan"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 10,
+   "ne": "बाल्मिकि",
+   "en": "Balmiki",
+   "variants": [
+    "Valmiki",
+    "Baalmiki"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 11,
+   "ne": "भंगिनी",
+   "en": "Bhangini",
+   "variants": []
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 12,
+   "ne": "भगत",
+   "en": "Bhagat",
+   "variants": []
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 13,
+   "ne": "भाङ्गी",
+   "en": "Bhangi",
+   "variants": [
+    "Bhaangi"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 14,
+   "ne": "भारती",
+   "en": "Bharati",
+   "variants": [
+    "Bharti",
+    "Bhaarati"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 15,
+   "ne": "मण्डल",
+   "en": "Mandal",
+   "variants": [
+    "Mondal"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 16,
+   "ne": "मरर",
+   "en": "Marar",
+   "variants": []
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 17,
+   "ne": "मल्लिक",
+   "en": "Mallik",
+   "variants": [
+    "Malik",
+    "Mallick"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 18,
+   "ne": "महतो",
+   "en": "Mahato",
+   "variants": [
+    "Mahto",
+    "Mahatto"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 19,
+   "ne": "महर",
+   "en": "Mahar",
+   "variants": []
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 20,
+   "ne": "महरा",
+   "en": "Mahara",
+   "variants": [
+    "Mahra"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 21,
+   "ne": "माझी",
+   "en": "Majhi",
+   "variants": [
+    "Maajhi",
+    "Manjhi"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 22,
+   "ne": "मेहतरनी",
+   "en": "Mehtarni",
+   "variants": [
+    "Mehatarani",
+    "Mehtarani"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 23,
+   "ne": "मेहता",
+   "en": "Mehta",
+   "variants": [
+    "Mehata"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 24,
+   "ne": "मेहरा",
+   "en": "Mehra",
+   "variants": [
+    "Mehara"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 25,
+   "ne": "यात्री",
+   "en": "Yatri",
+   "variants": [
+    "Yaatri"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 26,
+   "ne": "यादव",
+   "en": "Yadav",
+   "variants": [
+    "Yadaw",
+    "Jadav",
+    "Yaadav"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 27,
+   "ne": "रंजन",
+   "en": "Ranjan",
+   "variants": []
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 28,
+   "ne": "रबिदरिया",
+   "en": "Rabidariya",
+   "variants": [
+    "Ravidariya",
+    "Rabidaria"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 29,
+   "ne": "राउत",
+   "en": "Raut",
+   "variants": [
+    "Rout",
+    "Rawat"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 30,
+   "ne": "राजपूत",
+   "en": "Rajput",
+   "variants": [
+    "Rajpoot"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 31,
+   "ne": "राजवंशी",
+   "en": "Rajbanshi",
+   "variants": [
+    "Rajbansi",
+    "Rajvanshi",
+    "Rajbangshi"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 32,
+   "ne": "राय",
+   "en": "Ray",
+   "variants": [
+    "Rai",
+    "Roy"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 33,
+   "ne": "राली",
+   "en": "Rali",
+   "variants": [
+    "Raali"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 34,
+   "ne": "राव",
+   "en": "Rao",
+   "variants": [
+    "Raw",
+    "Rav"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 35,
+   "ne": "रावत",
+   "en": "Rawat",
+   "variants": [
+    "Raawat",
+    "Rabat"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 36,
+   "ne": "रोय",
+   "en": "Roy",
+   "variants": [
+    "Roi"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 37,
+   "ne": "विश्वास",
+   "en": "Biswas",
+   "variants": [
+    "Bishwas",
+    "Viswas",
+    "Vishwas",
+    "Biswash"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 38,
+   "ne": "शर्मा",
+   "en": "Sharma",
+   "variants": [
+    "Sarma"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 39,
+   "ne": "शाहि",
+   "en": "Shahi",
+   "variants": [
+    "Sahi",
+    "Shaahi"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 40,
+   "ne": "सतनामी",
+   "en": "Satnami",
+   "variants": [
+    "Satanami"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 41,
+   "ne": "सबरिया",
+   "en": "Sabariya",
+   "variants": [
+    "Sabaria",
+    "Sawariya"
+   ]
+  },
+  {
+   "pdf_page": 11,
+   "gazette_page": 14,
+   "region": "Madhesi Dalit",
+   "region_ne": "मधेशी दलित समुदाय",
+   "community": "Madhesi Dalit surnames that coincide with non-Dalit surnames",
+   "community_ne": "मधेसी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "serial": 42,
+   "ne": "सिंह",
+   "en": "Singh",
+   "variants": [
+    "Sinha",
+    "Shingh"
+   ]
+  }
+ ],
+ "uncertain": [
+  {
+   "pdf_page": 10,
+   "community": "Mestar",
+   "serial": 6,
+   "ne": "मङ्गी",
+   "reason": "Conjunct is small; read as मङ्गी (Mangi with ङ्ग), which duplicates serial 5 मंगी in a different spelling. Could conceivably be मङ्ङी/भङ्गी but मङ्गी is most likely."
+  },
+  {
+   "pdf_page": 11,
+   "community": "Madhesi Dalit surnames coinciding with non-Dalit",
+   "serial": 13,
+   "ne": "भाङ्गी",
+   "reason": "Conjunct is small; read as भाङ्गी (Bhangi with long aa)."
+  },
+  {
+   "pdf_page": 11,
+   "community": "Uraon",
+   "serial": 1,
+   "ne": "उरौव",
+   "reason": "Clearly printed as उरौव (Urauv); the community is usually written उराँव/Uraon/Oraon in English, so primary 'en' given as Uraon."
+  },
+  {
+   "pdf_page": 11,
+   "community": "Madhesi Dalit surnames coinciding with non-Dalit",
+   "serial": 6,
+   "ne": "धागड",
+   "reason": "Printed clearly as धागड; commonly known as Dhangad/Jhangad, romanized literally as Dhagad."
+  }
+ ]
+}

@@ -1,0 +1,5955 @@
+{
+ "pages": [
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "tables": [
+    {
+     "community": "Vishwakarma",
+     "serial_from": 1,
+     "serial_to": 110,
+     "count": 110,
+     "continued_from_previous_page": false
+    }
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "tables": [
+    {
+     "community": "Vishwakarma",
+     "serial_from": 111,
+     "serial_to": 284,
+     "count": 174,
+     "continued_from_previous_page": true
+    }
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "tables": [
+    {
+     "community": "Vishwakarma",
+     "serial_from": 285,
+     "serial_to": 348,
+     "count": 64,
+     "continued_from_previous_page": true
+    },
+    {
+     "community": "Pariyar",
+     "serial_from": 1,
+     "serial_to": 100,
+     "count": 100,
+     "continued_from_previous_page": false,
+     "may_continue_on_next_page": true
+    }
+   ]
+  }
+ ],
+ "headings": [
+  {
+   "pdf_page": 1,
+   "ne": "खण्ड ७६) संख्या ३६ नेपाल राजपत्र भाग ५ मिति २०८३।०६।०८",
+   "en": "Volume 76) Number 36, Nepal Gazette Part 5, Date 2083/06/08 (BS) [running header, repeated on pages 1-3]"
+  },
+  {
+   "pdf_page": 1,
+   "ne": "भाग ५",
+   "en": "Part 5"
+  },
+  {
+   "pdf_page": 1,
+   "ne": "नेपाल सरकार",
+   "en": "Government of Nepal"
+  },
+  {
+   "pdf_page": 1,
+   "ne": "महिला, बालबालिका, लैङ्गिक तथा यौनिक अल्पसङ्ख्यक र सामाजिक सुरक्षा मन्त्रालयको",
+   "en": "Of the Ministry of Women, Children, Gender and Sexual Minorities and Social Security"
+  },
+  {
+   "pdf_page": 1,
+   "ne": "सूचना",
+   "en": "Notice"
+  },
+  {
+   "pdf_page": 1,
+   "ne": "१. दलित समुदायको परिभाषा",
+   "en": "1. Definition of Dalit community"
+  },
+  {
+   "pdf_page": 1,
+   "ne": "२. दलित समुदायले प्रयोग गर्ने थरहरू",
+   "en": "2. Surnames used by the Dalit community"
+  },
+  {
+   "pdf_page": 1,
+   "ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "en": "(A) List of surnames used by the Hill Dalit community"
+  },
+  {
+   "pdf_page": 1,
+   "ne": "(१) विश्वकर्मा समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(1) Surnames used by the Vishwakarma community:- (table runs serial 1-110 on p.1, 111-284 on p.2, 285-348 on p.3)"
+  },
+  {
+   "pdf_page": 3,
+   "ne": "(२) परियार समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(2) Surnames used by the Pariyar community:- (serials restart at 1; 1-100 on p.3, likely continues on p.4)"
+  }
+ ],
+ "notes": "Page 1 (gazette p.4) preamble: 'Government of Nepal, Council of Ministers, on the recommendation of the Dalit Commission, has approved the following details concerning the definition of the Dalit community and the listing of surnames, and since it has decided to publish them in the Nepal Gazette, this notice is published:-' Section 1, Definition of Dalit community: 'Dalit community means the historical labouring community that in the past was treated as untouchable on the basis of the varnashram (caste) system, was subjected to oppression, humiliation and exclusion from all spheres of the state including economic, political, socio-cultural, educational and employment, and has made an important contribution to nation-building through labour, skill and art.' Section 2 begins: 'Surnames used by the Dalit community', sub-list (A) Hill Dalit community, group (1) Vishwakarma. Footer on every page (light grey, outside the table): 'आधिकारिकता मुद्रण विभागबाट प्रमाणित गरिएपछि मात्र लागु हुनेछ।' = 'Authenticity will apply only after certification by the Department of Printing.' Each page carries a large diagonal light-grey watermark (decorative/handwritten-style Devanagari, not part of the content) and a running header 'Volume 76) Number 36, Nepal Gazette Part 5, Date 2083/06/08'. Printed gazette page numbers: PDF p.1 = ४ (4), p.2 = ५ (5), p.3 = ६ (6). The Vishwakarma table spans all three pages without repeating its heading (serials 1-348 continuous). The Pariyar table starts on p.3 with serial 1 and ends at 100 at the page bottom; it probably continues on PDF p.4. Layout notes: Vishwakarma #242 'लावण-लावड' is printed across two lines in one cell (one serial); #322 'सेती सिरवाल' likewise wraps onto two lines in one cell. No signatures or footnotes on pages 1-3.",
+ "entries": [
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 1,
+   "ne": "अयर",
+   "en": "Ayar",
+   "variants": [
+    "Ayer"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 2,
+   "ne": "असरपति",
+   "en": "Asarpati",
+   "variants": [
+    "Asharpati"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 3,
+   "ne": "असुरपाति",
+   "en": "Asurpati",
+   "variants": [
+    "Asurpaati"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 4,
+   "ne": "आगरी",
+   "en": "Agari",
+   "variants": [
+    "Aagari"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 5,
+   "ne": "आग्री",
+   "en": "Agri",
+   "variants": [
+    "Aagri"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 6,
+   "ne": "आफरवाडी",
+   "en": "Apharwadi",
+   "variants": [
+    "Afarwadi",
+    "Apharwari"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 7,
+   "ne": "आफलघाती",
+   "en": "Aphalghati",
+   "variants": [
+    "Afalghati"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 8,
+   "ne": "आफलधोती",
+   "en": "Aphaldhoti",
+   "variants": [
+    "Afaldhoti"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 9,
+   "ne": "इरनाई",
+   "en": "Irnai",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 10,
+   "ne": "उखिरा",
+   "en": "Ukhira",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 11,
+   "ne": "उखेडा",
+   "en": "Ukheda",
+   "variants": [
+    "Ukhera"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 12,
+   "ne": "एयरपती",
+   "en": "Ayarpati",
+   "variants": [
+    "Eyarpati",
+    "Airpati"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 13,
+   "ne": "ओखेडा",
+   "en": "Okheda",
+   "variants": [
+    "Okhera"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 14,
+   "ne": "ओड",
+   "en": "Od",
+   "variants": [
+    "Odh",
+    "Ode"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 15,
+   "ne": "ओर",
+   "en": "Or",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 16,
+   "ne": "कडरा",
+   "en": "Kadara",
+   "variants": [
+    "Kadra",
+    "Karara"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 17,
+   "ne": "कडारा",
+   "en": "Kadara",
+   "variants": [
+    "Kadaara",
+    "Karara"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 18,
+   "ne": "कथसंकर",
+   "en": "Kathsankar",
+   "variants": [
+    "Kathshankar"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 19,
+   "ne": "कमेनी",
+   "en": "Kameni",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 20,
+   "ne": "कयल",
+   "en": "Kayal",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 21,
+   "ne": "करला",
+   "en": "Karla",
+   "variants": [
+    "Karala"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 22,
+   "ne": "करार",
+   "en": "Karar",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 23,
+   "ne": "कर्मा",
+   "en": "Karma",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 24,
+   "ne": "कर्मी",
+   "en": "Karmi",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 25,
+   "ne": "कलुवार",
+   "en": "Kaluwar",
+   "variants": [
+    "Kaluvar"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 26,
+   "ne": "कल्लेल",
+   "en": "Kallel",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 27,
+   "ne": "कवि",
+   "en": "Kavi",
+   "variants": [
+    "Kabi"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 28,
+   "ne": "कसरा",
+   "en": "Kasara",
+   "variants": [
+    "Kasra"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 29,
+   "ne": "कसारो",
+   "en": "Kasaro",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 30,
+   "ne": "कसेरा",
+   "en": "Kasera",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 31,
+   "ne": "कामी",
+   "en": "Kami",
+   "variants": [
+    "Kaami"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 32,
+   "ne": "काललोहार",
+   "en": "Kallohar",
+   "variants": [
+    "Kal Lohar",
+    "Kaal Lohar"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 33,
+   "ne": "कालाकोटी",
+   "en": "Kalakoti",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 34,
+   "ne": "कालीकोटे",
+   "en": "Kalikote",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 35,
+   "ne": "कालीमार",
+   "en": "Kalimar",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 36,
+   "ne": "कालीराज",
+   "en": "Kaliraj",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 37,
+   "ne": "कुमार्की",
+   "en": "Kumarki",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 38,
+   "ne": "कुयाल",
+   "en": "Kuyal",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 39,
+   "ne": "कुलगल",
+   "en": "Kulgal",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 40,
+   "ne": "कुलाल",
+   "en": "Kulal",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 41,
+   "ne": "कुलाला",
+   "en": "Kulala",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 42,
+   "ne": "कैनी",
+   "en": "Kaini",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 43,
+   "ne": "कोली",
+   "en": "Koli",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 44,
+   "ne": "कोहली",
+   "en": "Kohli",
+   "variants": [
+    "Kohali"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 45,
+   "ne": "कौशल",
+   "en": "Kaushal",
+   "variants": [
+    "Kausal",
+    "Koshal"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 46,
+   "ne": "खनेल",
+   "en": "Khanel",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 47,
+   "ne": "खाती",
+   "en": "Khati",
+   "variants": [
+    "Khatee"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 48,
+   "ne": "गजमिर",
+   "en": "Gajmir",
+   "variants": [
+    "Gajamir"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 49,
+   "ne": "गजमेर",
+   "en": "Gajmer",
+   "variants": [
+    "Gajamer"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 50,
+   "ne": "गदली",
+   "en": "Gadali",
+   "variants": [
+    "Gadli"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 51,
+   "ne": "गदाइली",
+   "en": "Gadaili",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 52,
+   "ne": "गदाल",
+   "en": "Gadal",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 53,
+   "ne": "गदेल",
+   "en": "Gadel",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 54,
+   "ne": "गद्दाल",
+   "en": "Gaddal",
+   "variants": [
+    "Gadal"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 55,
+   "ne": "गहतराज",
+   "en": "Gahatraj",
+   "variants": [
+    "Gahat Raj"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 56,
+   "ne": "गावा",
+   "en": "Gawa",
+   "variants": [
+    "Gaava"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 57,
+   "ne": "गुतील",
+   "en": "Gutil",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 58,
+   "ne": "गुरताल",
+   "en": "Gurtal",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 59,
+   "ne": "गोइराले",
+   "en": "Goirale",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 60,
+   "ne": "गोतामे",
+   "en": "Gotame",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 61,
+   "ne": "गोथे",
+   "en": "Gothe",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 62,
+   "ne": "गोर्खा",
+   "en": "Gorkha",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 63,
+   "ne": "गोल्डस्मिथ",
+   "en": "Goldsmith",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 64,
+   "ne": "गौड",
+   "en": "Gaud",
+   "variants": [
+    "Gaur",
+    "Gour"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 65,
+   "ne": "गौढ",
+   "en": "Gaudh",
+   "variants": [
+    "Gaurh"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 66,
+   "ne": "गौरी",
+   "en": "Gauri",
+   "variants": [
+    "Gouri"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 67,
+   "ne": "घडेरी",
+   "en": "Ghaderi",
+   "variants": [
+    "Ghareri"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 68,
+   "ne": "घतानी",
+   "en": "Ghatani",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 69,
+   "ne": "घताने",
+   "en": "Ghatane",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 70,
+   "ne": "घताल",
+   "en": "Ghatal",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 71,
+   "ne": "घमाल",
+   "en": "Ghamal",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 72,
+   "ne": "घर्तिमिरे",
+   "en": "Ghartimire",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 73,
+   "ne": "घर्तीववरे",
+   "en": "Ghartibabare",
+   "variants": [
+    "Ghartiwabare"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 74,
+   "ne": "घामघत्ले",
+   "en": "Ghamghatle",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 75,
+   "ne": "घामछत्ल",
+   "en": "Ghamchhatal",
+   "variants": [
+    "Ghamchatal"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 76,
+   "ne": "चँदारा",
+   "en": "Chandara",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 77,
+   "ne": "चन्दा",
+   "en": "Chanda",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 78,
+   "ne": "चितौरे",
+   "en": "Chitaure",
+   "variants": [
+    "Chitoure"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 79,
+   "ne": "चुनार",
+   "en": "Chunar",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 80,
+   "ne": "चुनारा",
+   "en": "Chunara",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 81,
+   "ne": "चौठेमार",
+   "en": "Chauthemar",
+   "variants": [
+    "Chouthemar"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 82,
+   "ne": "चौढेमार",
+   "en": "Chaudhemar",
+   "variants": [
+    "Choudhemar"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 83,
+   "ne": "छविसे",
+   "en": "Chhabise",
+   "variants": [
+    "Chabise"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 84,
+   "ne": "छामछल्न",
+   "en": "Chhamchhalna",
+   "variants": [
+    "Chamchalna"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 85,
+   "ne": "छिनाल",
+   "en": "Chhinal",
+   "variants": [
+    "Chinal"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 86,
+   "ne": "छिस्तल",
+   "en": "Chhistal",
+   "variants": [
+    "Chistal"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 87,
+   "ne": "छिस्तुल",
+   "en": "Chhistul",
+   "variants": [
+    "Chistul"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 88,
+   "ne": "जइगडी",
+   "en": "Jaigadi",
+   "variants": [
+    "Jaigari"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 89,
+   "ne": "जगडी",
+   "en": "Jagadi",
+   "variants": [
+    "Jagari"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 90,
+   "ne": "जगतीपुरे",
+   "en": "Jagatipure",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 91,
+   "ne": "जडकामी",
+   "en": "Jadkami",
+   "variants": [
+    "Jarkami"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 92,
+   "ne": "जनकर्मी",
+   "en": "Jankarmi",
+   "variants": [
+    "Janakarmi"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 93,
+   "ne": "जनाला",
+   "en": "Janala",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 94,
+   "ne": "जम्लाली",
+   "en": "Jamlali",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 95,
+   "ne": "जयगढी",
+   "en": "Jaygadhi",
+   "variants": [
+    "Jaigadhi"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 96,
+   "ne": "जौंडकामी",
+   "en": "Jaundkami",
+   "variants": [
+    "Jaudkami"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 97,
+   "ne": "जाब्ली",
+   "en": "Jabli",
+   "variants": [
+    "Jawli"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 98,
+   "ne": "जैगडी",
+   "en": "Jaigadi",
+   "variants": [
+    "Jaigari"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 99,
+   "ne": "ज्याबन",
+   "en": "Jyaban",
+   "variants": [
+    "Jyawan"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 100,
+   "ne": "टमटा",
+   "en": "Tamata",
+   "variants": [
+    "Tamta"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 101,
+   "ne": "टमट्टा",
+   "en": "Tamatta",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 102,
+   "ne": "टमाटा",
+   "en": "Tamata",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 103,
+   "ne": "टोमटा",
+   "en": "Tomata",
+   "variants": [
+    "Tomta"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 104,
+   "ne": "ठगन्ना",
+   "en": "Thaganna",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 105,
+   "ne": "ठटरा",
+   "en": "Thatara",
+   "variants": [
+    "Thatra"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 106,
+   "ne": "डडालीयर",
+   "en": "Dadaliyar",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 107,
+   "ne": "डल्ली",
+   "en": "Dalli",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 108,
+   "ne": "डाडावाडी",
+   "en": "Dadawadi",
+   "variants": [
+    "Darawari"
+   ]
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 109,
+   "ne": "डोटेली",
+   "en": "Doteli",
+   "variants": []
+  },
+  {
+   "pdf_page": 1,
+   "gazette_page": 4,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 110,
+   "ne": "ढुन्केल",
+   "en": "Dhunkel",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 111,
+   "ne": "तलेल",
+   "en": "Talel",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 112,
+   "ne": "ताम्रकार",
+   "en": "Tamrakar",
+   "variants": [
+    "Tamarkar"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 113,
+   "ne": "तिरुवा",
+   "en": "Tiruwa",
+   "variants": [
+    "Tiruva"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 114,
+   "ne": "तिरुवाल",
+   "en": "Tiruwal",
+   "variants": [
+    "Tiruval"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 115,
+   "ne": "त्यागी",
+   "en": "Tyagi",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 116,
+   "ne": "थोकी",
+   "en": "Thoki",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 117,
+   "ne": "ददेल",
+   "en": "Dadel",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 118,
+   "ne": "दयाल",
+   "en": "Dayal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 119,
+   "ne": "दर्नाल",
+   "en": "Darnal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 120,
+   "ne": "दर्लामी",
+   "en": "Darlami",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 121,
+   "ne": "दलामी",
+   "en": "Dalami",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 122,
+   "ne": "दियाली",
+   "en": "Diyali",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 123,
+   "ne": "दुदराज",
+   "en": "Dudraj",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 124,
+   "ne": "दुधराज",
+   "en": "Dudhraj",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 125,
+   "ne": "दुधसुनार",
+   "en": "Dudhsunar",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 126,
+   "ne": "दुप्राकोटी",
+   "en": "Duprakoti",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 127,
+   "ne": "दुराल",
+   "en": "Dural",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 128,
+   "ne": "दुरैली",
+   "en": "Duraili",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 129,
+   "ne": "दूतराज",
+   "en": "Dutraj",
+   "variants": [
+    "Dootraj"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 130,
+   "ne": "देउती",
+   "en": "Deuti",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 131,
+   "ne": "देउल्याल",
+   "en": "Deulyal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 132,
+   "ne": "देवपाते",
+   "en": "Devpate",
+   "variants": [
+    "Debpate"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 133,
+   "ne": "द्धन्द्रपरे",
+   "en": "Dwandrapare",
+   "variants": [
+    "Dhandrapare"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 134,
+   "ne": "धनुक",
+   "en": "Dhanuk",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 135,
+   "ne": "धनुकी",
+   "en": "Dhanuki",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 136,
+   "ne": "धनुके",
+   "en": "Dhanuke",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 137,
+   "ne": "धन्याल",
+   "en": "Dhanyal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 138,
+   "ne": "धमाल",
+   "en": "Dhamal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 139,
+   "ne": "धमाला",
+   "en": "Dhamala",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 140,
+   "ne": "धम्याल",
+   "en": "Dhamyal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 141,
+   "ne": "धयाल",
+   "en": "Dhayal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 142,
+   "ne": "धानीक",
+   "en": "Dhanik",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 143,
+   "ne": "धानुक",
+   "en": "Dhanuk",
+   "variants": [
+    "Dhaanuk"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 144,
+   "ne": "धानुके",
+   "en": "Dhanuke",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 145,
+   "ne": "धोतीकामी",
+   "en": "Dhotikami",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 146,
+   "ne": "नचेल",
+   "en": "Nachel",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 147,
+   "ne": "निशानी",
+   "en": "Nishani",
+   "variants": [
+    "Nisani"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 148,
+   "ne": "नेपाली",
+   "en": "Nepali",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 149,
+   "ne": "पटेल",
+   "en": "Patel",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 150,
+   "ne": "पद्धयोती",
+   "en": "Paddhayoti",
+   "variants": [
+    "Padyoti"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 151,
+   "ne": "पध्दयोती",
+   "en": "Paddhayoti",
+   "variants": [
+    "Padhdayoti",
+    "Padyoti"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 152,
+   "ne": "परतेल",
+   "en": "Partel",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 153,
+   "ne": "परी",
+   "en": "Pari",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 154,
+   "ne": "पलौंती",
+   "en": "Palaunti",
+   "variants": [
+    "Palounti"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 155,
+   "ne": "पल्यान",
+   "en": "Palyan",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 156,
+   "ne": "पल्याल",
+   "en": "Palyal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 157,
+   "ne": "पल्लय",
+   "en": "Pallay",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 158,
+   "ne": "पाइटु",
+   "en": "Paitu",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 159,
+   "ne": "पाददेउती",
+   "en": "Paddeuti",
+   "variants": [
+    "Padadeuti"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 160,
+   "ne": "पाध्यवती",
+   "en": "Padhyawati",
+   "variants": [
+    "Padhyabati"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 161,
+   "ne": "पार्की",
+   "en": "Parki",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 162,
+   "ne": "पियाली",
+   "en": "Piyali",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 163,
+   "ne": "पोर्तेल",
+   "en": "Portel",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 164,
+   "ne": "पौडेली",
+   "en": "Paudeli",
+   "variants": [
+    "Poudeli"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 165,
+   "ne": "प्रतेल",
+   "en": "Pratel",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 166,
+   "ne": "प्रपाला",
+   "en": "Prapala",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 167,
+   "ne": "प्रेमी",
+   "en": "Premi",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 168,
+   "ne": "प्वाल्याल",
+   "en": "Pwalyal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 169,
+   "ne": "बएल",
+   "en": "Bael",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 170,
+   "ne": "बगालेथापा",
+   "en": "Bagalethapa",
+   "variants": [
+    "Bagale Thapa"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 171,
+   "ne": "बछाली",
+   "en": "Bachhali",
+   "variants": [
+    "Bachali"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 172,
+   "ne": "बटला",
+   "en": "Batala",
+   "variants": [
+    "Batla"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 173,
+   "ne": "बयानी",
+   "en": "Bayani",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 174,
+   "ne": "बराईली",
+   "en": "Baraili",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 175,
+   "ne": "बर्विजे",
+   "en": "Barbije",
+   "variants": [
+    "Barvije"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 176,
+   "ne": "बल्मान",
+   "en": "Balman",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 177,
+   "ne": "बसक्याल",
+   "en": "Baskyal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 178,
+   "ne": "बाँठो",
+   "en": "Bantho",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 179,
+   "ne": "बान्दे",
+   "en": "Bande",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 180,
+   "ne": "बालोमर",
+   "en": "Balomar",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 181,
+   "ne": "बासपाने",
+   "en": "Baspane",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 182,
+   "ne": "बि.सी",
+   "en": "BC",
+   "variants": [
+    "B.C.",
+    "Bisi"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 183,
+   "ne": "बिटालु",
+   "en": "Bitalu",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 184,
+   "ne": "बिर्केल",
+   "en": "Birkel",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 185,
+   "ne": "बिसोकर्मा",
+   "en": "Bisokarma",
+   "variants": [
+    "Bishokarma"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 186,
+   "ne": "बुरीटमटा",
+   "en": "Buritamata",
+   "variants": [
+    "Buritamta"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 187,
+   "ne": "बुर्नेटमटा",
+   "en": "Burnetamata",
+   "variants": [
+    "Burnetamta"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 188,
+   "ne": "भन्याल",
+   "en": "Bhanyal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 189,
+   "ne": "भारध्वाज",
+   "en": "Bhardwaj",
+   "variants": [
+    "Bharadwaj",
+    "Bhardhwaj"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 190,
+   "ne": "भिजाल",
+   "en": "Bhijal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 191,
+   "ne": "भियाल",
+   "en": "Bhiyal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 192,
+   "ne": "भुल",
+   "en": "Bhul",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 193,
+   "ne": "भोटेल",
+   "en": "Bhotel",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 194,
+   "ne": "भ्याल",
+   "en": "Bhyal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 195,
+   "ne": "म:रकोहली",
+   "en": "Markohali",
+   "variants": [
+    "Markohli"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 196,
+   "ne": "मगरा",
+   "en": "Magara",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 197,
+   "ne": "मडयाल",
+   "en": "Madyal",
+   "variants": [
+    "Maryal"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 198,
+   "ne": "मध्य",
+   "en": "Madhya",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 199,
+   "ne": "मयाल",
+   "en": "Mayal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 200,
+   "ne": "मलाती",
+   "en": "Malati",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 201,
+   "ne": "महर",
+   "en": "Mahar",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 202,
+   "ne": "महिराज",
+   "en": "Mahiraj",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 203,
+   "ne": "महिलीपार",
+   "en": "Mahilipar",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 204,
+   "ne": "माकुने",
+   "en": "Makune",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 205,
+   "ne": "मिझार",
+   "en": "Mijhar",
+   "variants": [
+    "Mijar"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 206,
+   "ne": "मिस्त्री",
+   "en": "Mistri",
+   "variants": [
+    "Mistry"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 207,
+   "ne": "मुड्याल",
+   "en": "Mudyal",
+   "variants": [
+    "Muryal"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 208,
+   "ne": "मौर",
+   "en": "Maur",
+   "variants": [
+    "Mour"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 209,
+   "ne": "रकेल",
+   "en": "Rakel",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 210,
+   "ne": "रपशंकर",
+   "en": "Rapshankar",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 211,
+   "ne": "रपाल",
+   "en": "Rapal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 212,
+   "ne": "रसाइली",
+   "en": "Rasaili",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 213,
+   "ne": "रसाल",
+   "en": "Rasal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 214,
+   "ne": "रसाली",
+   "en": "Rasali",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 215,
+   "ne": "रहपाल",
+   "en": "Rahapal",
+   "variants": [
+    "Rahpal"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 216,
+   "ne": "राक्से",
+   "en": "Rakse",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 217,
+   "ne": "राक्सेठाकुर",
+   "en": "Raksethakur",
+   "variants": [
+    "Rakse Thakur"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 218,
+   "ne": "राजकोटी",
+   "en": "Rajkoti",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 219,
+   "ne": "राजवुर्देल",
+   "en": "Rajburdel",
+   "variants": [
+    "Rajwurdel"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 220,
+   "ne": "राजी",
+   "en": "Raji",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 221,
+   "ne": "राजीलौहार",
+   "en": "Rajilauhar",
+   "variants": [
+    "Rajilouhar"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 222,
+   "ne": "राम",
+   "en": "Ram",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 223,
+   "ne": "रामछाम",
+   "en": "Ramchham",
+   "variants": [
+    "Ramcham"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 224,
+   "ne": "रामजाली",
+   "en": "Ramjali",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 225,
+   "ne": "रामदाम",
+   "en": "Ramdam",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 226,
+   "ne": "रामदार",
+   "en": "Ramdar",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 227,
+   "ne": "रास्कोटी",
+   "en": "Raskoti",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 228,
+   "ne": "रिसाल",
+   "en": "Risal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 229,
+   "ne": "रुचाल",
+   "en": "Ruchal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 230,
+   "ne": "रुचालु",
+   "en": "Ruchalu",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 231,
+   "ne": "रैकाल",
+   "en": "Raikal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 232,
+   "ne": "लकाई",
+   "en": "Lakai",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 233,
+   "ne": "लकान्दी",
+   "en": "Lakandi",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 234,
+   "ne": "लकान्द्री",
+   "en": "Lakandri",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 235,
+   "ne": "लकान्द्रे",
+   "en": "Lakandre",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 236,
+   "ne": "लकान्री",
+   "en": "Lakanri",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 237,
+   "ne": "लखडा",
+   "en": "Lakhada",
+   "variants": [
+    "Lakhara"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 238,
+   "ne": "लवार",
+   "en": "Lawar",
+   "variants": [
+    "Lavar"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 239,
+   "ne": "लाखड",
+   "en": "Lakhad",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 240,
+   "ne": "लामगादे",
+   "en": "Lamgade",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 241,
+   "ne": "लामगोद",
+   "en": "Lamgod",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 242,
+   "ne": "लावण-लावड",
+   "en": "Lawan-Lawad",
+   "variants": [
+    "Lawan Lawad"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 243,
+   "ne": "लुपलुङ्गे",
+   "en": "Luplunge",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 244,
+   "ne": "लुवार",
+   "en": "Luwar",
+   "variants": [
+    "Luvar"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 245,
+   "ne": "लुहागन",
+   "en": "Luhagan",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 246,
+   "ne": "लुहार",
+   "en": "Luhar",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 247,
+   "ne": "लोहार",
+   "en": "Lohar",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 248,
+   "ne": "लोहिया",
+   "en": "Lohiya",
+   "variants": [
+    "Lohia"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 249,
+   "ne": "लौकान",
+   "en": "Laukan",
+   "variants": [
+    "Loukan"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 250,
+   "ne": "ल्थर",
+   "en": "Lthar",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 251,
+   "ne": "ल्वागुन",
+   "en": "Lwagun",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 252,
+   "ne": "वंशपाली",
+   "en": "Banshapali",
+   "variants": [
+    "Vanshpali",
+    "Bansapali"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 253,
+   "ne": "वड",
+   "en": "Bad",
+   "variants": [
+    "Wad"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 254,
+   "ne": "वथानी",
+   "en": "Bathani",
+   "variants": [
+    "Wathani"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 255,
+   "ne": "वरहि",
+   "en": "Barahi",
+   "variants": [
+    "Warahi"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 256,
+   "ne": "वराली",
+   "en": "Barali",
+   "variants": [
+    "Warali"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 257,
+   "ne": "वरेली",
+   "en": "Bareli",
+   "variants": [
+    "Wareli"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 258,
+   "ne": "वर्खेमर",
+   "en": "Barkhemar",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 259,
+   "ne": "वर्मा",
+   "en": "Barma",
+   "variants": [
+    "Verma",
+    "Varma"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 260,
+   "ne": "वागले",
+   "en": "Bagale",
+   "variants": [
+    "Wagle",
+    "Bagle"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 261,
+   "ne": "वावली",
+   "en": "Bawali",
+   "variants": [
+    "Wawali"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 262,
+   "ne": "वि.क",
+   "en": "BK",
+   "variants": [
+    "B.K."
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 263,
+   "ne": "वि.के.",
+   "en": "BK",
+   "variants": [
+    "B.K."
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 264,
+   "ne": "वि.शी",
+   "en": "B.Shi",
+   "variants": [
+    "B.C.",
+    "Bishi"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 265,
+   "ne": "विखैमर",
+   "en": "Bikhaimar",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 266,
+   "ne": "विठारी",
+   "en": "Bithari",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 267,
+   "ne": "विर्खेमर",
+   "en": "Birkhemar",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 268,
+   "ne": "विश्व",
+   "en": "Bishwa",
+   "variants": [
+    "Vishwa",
+    "Biswa",
+    "Bishwo"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 269,
+   "ne": "विश्वकर्मा",
+   "en": "Bishwakarma",
+   "variants": [
+    "Bishwokarma",
+    "Biswakarma",
+    "Vishwakarma",
+    "BK"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 270,
+   "ne": "वुचेभाले",
+   "en": "Buchebhale",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 271,
+   "ne": "वेथानी",
+   "en": "Bethani",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 272,
+   "ne": "वेदानी",
+   "en": "Bedani",
+   "variants": [
+    "Vedani"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 273,
+   "ne": "व्यागी",
+   "en": "Byagi",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 274,
+   "ne": "शंकर",
+   "en": "Shankar",
+   "variants": [
+    "Sankar"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 275,
+   "ne": "शाहु",
+   "en": "Shahu",
+   "variants": [
+    "Sahu"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 276,
+   "ne": "शेरेला",
+   "en": "Sherela",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 277,
+   "ne": "श्रमकोटी",
+   "en": "Shramkoti",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 278,
+   "ne": "श्रीपाइली",
+   "en": "Shripaili",
+   "variants": [
+    "Sripaili"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 279,
+   "ne": "श्रीपाली",
+   "en": "Shripali",
+   "variants": [
+    "Sripali"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 280,
+   "ne": "संकटयाल",
+   "en": "Sankatyal",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 281,
+   "ne": "सतशंकर",
+   "en": "Satshankar",
+   "variants": [
+    "Satsankar"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 282,
+   "ne": "सतशंखर",
+   "en": "Satshankhar",
+   "variants": []
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 283,
+   "ne": "सदाशंकर",
+   "en": "Sadashankar",
+   "variants": [
+    "Sadasankar"
+   ]
+  },
+  {
+   "pdf_page": 2,
+   "gazette_page": 5,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 284,
+   "ne": "सराल",
+   "en": "Saral",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 285,
+   "ne": "सहनी",
+   "en": "Sahani",
+   "variants": [
+    "Sahni"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 286,
+   "ne": "सहुरखाती",
+   "en": "Sahurkhati",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 287,
+   "ne": "साई",
+   "en": "Sai",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 288,
+   "ne": "सानी",
+   "en": "Sani",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 289,
+   "ne": "साशंकर",
+   "en": "Sashankar",
+   "variants": [
+    "Sasankar"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 290,
+   "ne": "साशङ्कर",
+   "en": "Sashankar",
+   "variants": [
+    "Sasankar"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 291,
+   "ne": "साहनी",
+   "en": "Sahani",
+   "variants": [
+    "Sahni"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 292,
+   "ne": "साहानी",
+   "en": "Sahani",
+   "variants": [
+    "Sahaani"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 293,
+   "ne": "साहु",
+   "en": "Sahu",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 294,
+   "ne": "सिंगडरे",
+   "en": "Singadare",
+   "variants": [
+    "Singdare"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 295,
+   "ne": "सिंगौली",
+   "en": "Singauli",
+   "variants": [
+    "Singouli"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 296,
+   "ne": "सिकर्मी",
+   "en": "Sikarmi",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 297,
+   "ne": "सिगाउरे",
+   "en": "Sigaure",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 298,
+   "ne": "सिडऔरी",
+   "en": "Sidauri",
+   "variants": [
+    "Singauri"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 299,
+   "ne": "सिनचुरी",
+   "en": "Sinchuri",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 300,
+   "ne": "सिन्चौरी",
+   "en": "Sinchauri",
+   "variants": [
+    "Sinchouri"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 301,
+   "ne": "सिमलखडा",
+   "en": "Simalkhada",
+   "variants": [
+    "Simalkhara"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 302,
+   "ne": "सिमलदिया",
+   "en": "Simaldiya",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 303,
+   "ne": "सिर्पाइली",
+   "en": "Sirpaili",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 304,
+   "ne": "सिर्पाली",
+   "en": "Sirpali",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 305,
+   "ne": "सिल्खाल",
+   "en": "Silkhal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 306,
+   "ne": "सुखाल",
+   "en": "Sukhal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 307,
+   "ne": "सुजी",
+   "en": "Suji",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 308,
+   "ne": "सुनकामी",
+   "en": "Sunkami",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 309,
+   "ne": "सुनचिऔउरी",
+   "en": "Sunchiauri",
+   "variants": [
+    "Sunchiuri"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 310,
+   "ne": "सुनधुवा",
+   "en": "Sundhuwa",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 311,
+   "ne": "सुनवार",
+   "en": "Sunwar",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 312,
+   "ne": "सुनार",
+   "en": "Sunar",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 313,
+   "ne": "सुनी",
+   "en": "Suni",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 314,
+   "ne": "सुनेल",
+   "en": "Sunel",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 315,
+   "ne": "सुन्चिउरी",
+   "en": "Sunchiuri",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 316,
+   "ne": "सुन्चुरी",
+   "en": "Sunchuri",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 317,
+   "ne": "सुन्चौरी",
+   "en": "Sunchauri",
+   "variants": [
+    "Sunchouri"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 318,
+   "ne": "सुन्च्युरी",
+   "en": "Sunchyuri",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 319,
+   "ne": "सुरुवाल",
+   "en": "Suruwal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 320,
+   "ne": "सेतिमहर",
+   "en": "Setimahar",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 321,
+   "ne": "सेती",
+   "en": "Seti",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 322,
+   "ne": "सेती सिरवाल",
+   "en": "Seti Sirwal",
+   "variants": [
+    "Setisirwal"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 323,
+   "ne": "सेतीपार",
+   "en": "Setipar",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 324,
+   "ne": "सेतीमगर",
+   "en": "Setimagar",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 325,
+   "ne": "सेतीमहर",
+   "en": "Setimahar",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 326,
+   "ne": "सेतीमोर",
+   "en": "Setimor",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 327,
+   "ne": "सेतीसिलाल",
+   "en": "Setisilal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 328,
+   "ne": "सेतीसुरुवाल",
+   "en": "Setisuruwal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 329,
+   "ne": "सेन्चुरी",
+   "en": "Senchuri",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 330,
+   "ne": "सेन्चौरी",
+   "en": "Senchauri",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 331,
+   "ne": "सेरला",
+   "en": "Serala",
+   "variants": [
+    "Serla"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 332,
+   "ne": "सेराल",
+   "en": "Seral",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 333,
+   "ne": "सेराला",
+   "en": "Serala",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 334,
+   "ne": "सेर्पाली",
+   "en": "Serpali",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 335,
+   "ne": "सेवा",
+   "en": "Sewa",
+   "variants": [
+    "Seva"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 336,
+   "ne": "सैसवाल",
+   "en": "Saiswal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 337,
+   "ne": "सोनाम",
+   "en": "Sonam",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 338,
+   "ne": "सोनार",
+   "en": "Sonar",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 339,
+   "ne": "सोनाहा",
+   "en": "Sonaha",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 340,
+   "ne": "सोनी",
+   "en": "Soni",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 341,
+   "ne": "सोप",
+   "en": "Sop",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 342,
+   "ne": "सोव",
+   "en": "Sob",
+   "variants": [
+    "Sov"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 343,
+   "ne": "स्नेही",
+   "en": "Snehi",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 344,
+   "ne": "स्मिथ",
+   "en": "Smith",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 345,
+   "ne": "स्वर्णकार",
+   "en": "Swarnakar",
+   "variants": [
+    "Sornakar",
+    "Swarnkar"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 346,
+   "ne": "हर्मेल",
+   "en": "Harmel",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 347,
+   "ne": "हुम्लाली",
+   "en": "Humlali",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Vishwakarma",
+   "community_ne": "विश्वकर्मा",
+   "serial": 348,
+   "ne": "हेमच्यूरी",
+   "en": "Hemchyuri",
+   "variants": [
+    "Hemchuri"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 1,
+   "ne": "अछामी",
+   "en": "Achhami",
+   "variants": [
+    "Achami"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 2,
+   "ne": "अछामे",
+   "en": "Achhame",
+   "variants": [
+    "Achame"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 3,
+   "ne": "अपटारया",
+   "en": "Aptaraya",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 4,
+   "ne": "अससाय",
+   "en": "Asasay",
+   "variants": [
+    "Asasaya"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 5,
+   "ne": "असासै",
+   "en": "Asasai",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 6,
+   "ne": "अस्कोटी",
+   "en": "Askoti",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 7,
+   "ne": "आउजी",
+   "en": "Auji",
+   "variants": [
+    "Aauji"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 8,
+   "ne": "आवीखोली",
+   "en": "Abikholi",
+   "variants": [
+    "Awikholi"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 9,
+   "ne": "ओडेतोली",
+   "en": "Odetoli",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 10,
+   "ne": "कठैवारी",
+   "en": "Kathaiwari",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 11,
+   "ne": "कडाल",
+   "en": "Kadal",
+   "variants": [
+    "Karal"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 12,
+   "ne": "कढैवरी",
+   "en": "Kadhaiwari",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 13,
+   "ne": "कनाल",
+   "en": "Kanal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 14,
+   "ne": "करर्णकिर",
+   "en": "Karnakir",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 15,
+   "ne": "करुवाल",
+   "en": "Karuwal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 16,
+   "ne": "कर्णबिर",
+   "en": "Karnabir",
+   "variants": [
+    "Karnbir"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 17,
+   "ne": "कर्णबिरी",
+   "en": "Karnabiri",
+   "variants": [
+    "Karnbiri"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 18,
+   "ne": "कर्नाल",
+   "en": "Karnal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 19,
+   "ne": "कलाखाती",
+   "en": "Kalakhati",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 20,
+   "ne": "काखडे",
+   "en": "Kakhade",
+   "variants": [
+    "Kakhare"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 21,
+   "ne": "कार्कीढोली",
+   "en": "Karkidholi",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 22,
+   "ne": "कालाखाती",
+   "en": "Kalakhati",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 23,
+   "ne": "कालाखानी",
+   "en": "Kalakhani",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 24,
+   "ne": "कालाथोकी",
+   "en": "Kalathoki",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 25,
+   "ne": "कालिकोटे",
+   "en": "Kalikote",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 26,
+   "ne": "कालीदास",
+   "en": "Kalidas",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 27,
+   "ne": "कुखुरे",
+   "en": "Kukhure",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 28,
+   "ne": "कुसुले",
+   "en": "Kusule",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 29,
+   "ne": "कोखरे",
+   "en": "Kokhare",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 30,
+   "ne": "कोटयाल",
+   "en": "Kotyal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 31,
+   "ne": "कोटाञ्जरी",
+   "en": "Kotanjari",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 32,
+   "ne": "कोटानजारी",
+   "en": "Kotanjari",
+   "variants": [
+    "Kotanajari"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 33,
+   "ne": "कोटान्जली",
+   "en": "Kotanjali",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 34,
+   "ne": "कोहराल",
+   "en": "Koharal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 35,
+   "ne": "कौशिक",
+   "en": "Kaushik",
+   "variants": [
+    "Koushik"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 36,
+   "ne": "खराल",
+   "en": "Kharal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 37,
+   "ne": "खाती",
+   "en": "Khati",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 38,
+   "ne": "गजमेयर",
+   "en": "Gajmeyar",
+   "variants": [
+    "Gajameyar"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 39,
+   "ne": "गजमेर",
+   "en": "Gajmer",
+   "variants": [
+    "Gajamer"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 40,
+   "ne": "गनवाग",
+   "en": "Ganwag",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 41,
+   "ne": "गहतराज",
+   "en": "Gahatraj",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 42,
+   "ne": "गुइदे",
+   "en": "Guide",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 43,
+   "ne": "गुईदेल",
+   "en": "Guidel",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 44,
+   "ne": "गुणपाल",
+   "en": "Gunpal",
+   "variants": [
+    "Gunapal"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 45,
+   "ne": "गुनपाल",
+   "en": "Gunpal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 46,
+   "ne": "गुनियाल",
+   "en": "Guniyal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 47,
+   "ne": "गोतामे",
+   "en": "Gotame",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 48,
+   "ne": "गोरखनाथ",
+   "en": "Gorakhnath",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 49,
+   "ne": "गोरेचन्द्रे",
+   "en": "Gorechandre",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 50,
+   "ne": "गोर्खेल",
+   "en": "Gorkhel",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 51,
+   "ne": "गौड",
+   "en": "Gaud",
+   "variants": [
+    "Gaur",
+    "Gour"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 52,
+   "ne": "गौढ",
+   "en": "Gaudh",
+   "variants": [
+    "Gaurh"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 53,
+   "ne": "गौतम",
+   "en": "Gautam",
+   "variants": [
+    "Goutam"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 54,
+   "ne": "गौरवाग",
+   "en": "Gaurwag",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 55,
+   "ne": "गौराम",
+   "en": "Gauram",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 56,
+   "ne": "गौरी",
+   "en": "Gauri",
+   "variants": [
+    "Gouri"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 57,
+   "ne": "गौरीपीपल",
+   "en": "Gauripipal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 58,
+   "ne": "घतानी",
+   "en": "Ghatani",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 59,
+   "ne": "घतामे",
+   "en": "Ghatame",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 60,
+   "ne": "घलेख",
+   "en": "Ghalekh",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 61,
+   "ne": "घिले",
+   "en": "Ghile",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 62,
+   "ne": "घेले",
+   "en": "Ghele",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 63,
+   "ne": "चण्डुचार",
+   "en": "Chanduchar",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 64,
+   "ne": "चाहार",
+   "en": "Chahar",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 65,
+   "ne": "चुडाल",
+   "en": "Chudal",
+   "variants": [
+    "Chural"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 66,
+   "ne": "चौडल",
+   "en": "Chaudal",
+   "variants": [
+    "Choudal"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 67,
+   "ne": "छडियाल",
+   "en": "Chhadiyal",
+   "variants": [
+    "Chadiyal"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 68,
+   "ne": "छिनाल",
+   "en": "Chhinal",
+   "variants": [
+    "Chinal"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 69,
+   "ne": "जइरु",
+   "en": "Jairu",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 70,
+   "ne": "जनैदार",
+   "en": "Janaidar",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 71,
+   "ne": "जिजाकोटी",
+   "en": "Jijakoti",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 72,
+   "ne": "जिजिकोटा",
+   "en": "Jijikota",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 73,
+   "ne": "जैरु",
+   "en": "Jairu",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 74,
+   "ne": "टि.एल.",
+   "en": "TL",
+   "variants": [
+    "T.L."
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 75,
+   "ne": "टेलर",
+   "en": "Tailor",
+   "variants": [
+    "Telar",
+    "Taylor"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 76,
+   "ne": "ठटाल",
+   "en": "Thatal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 77,
+   "ne": "ठडराई",
+   "en": "Thadrai",
+   "variants": [
+    "Thadarai"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 78,
+   "ne": "ठराई",
+   "en": "Tharai",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 79,
+   "ne": "ठराल",
+   "en": "Tharal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 80,
+   "ne": "ठ्याकी",
+   "en": "Thyaki",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 81,
+   "ne": "डेणे",
+   "en": "Dene",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 82,
+   "ne": "डैणे",
+   "en": "Daine",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 83,
+   "ne": "डौड",
+   "en": "Daud",
+   "variants": [
+    "Doud"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 84,
+   "ne": "ढोली",
+   "en": "Dholi",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 85,
+   "ne": "ढ्याकी",
+   "en": "Dhyaki",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 86,
+   "ne": "तिखत्री",
+   "en": "Tikhatri",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 87,
+   "ne": "तिखातरी",
+   "en": "Tikhatari",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 88,
+   "ne": "तिखात्री",
+   "en": "Tikhatri",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 89,
+   "ne": "तिरुवा",
+   "en": "Tiruwa",
+   "variants": [
+    "Tiruva"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 90,
+   "ne": "तिलक्यानी",
+   "en": "Tilakyani",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 91,
+   "ne": "त्रिखत्री",
+   "en": "Trikhatri",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 92,
+   "ne": "थगुन्ना",
+   "en": "Thagunna",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 93,
+   "ne": "थलारी",
+   "en": "Thalari",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 94,
+   "ne": "दकास",
+   "en": "Dakas",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 95,
+   "ne": "दनोल",
+   "en": "Danol",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 96,
+   "ne": "दमाई",
+   "en": "Damai",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 97,
+   "ne": "दमाई परेल",
+   "en": "Damai Parel",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 98,
+   "ne": "दरनाल",
+   "en": "Darnal",
+   "variants": []
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 99,
+   "ne": "दर्जी",
+   "en": "Darji",
+   "variants": [
+    "Darjee"
+   ]
+  },
+  {
+   "pdf_page": 3,
+   "gazette_page": 6,
+   "region": "Hill Dalit",
+   "region_ne": "पहाडी दलित समुदाय",
+   "community": "Pariyar",
+   "community_ne": "परियार",
+   "serial": 100,
+   "ne": "दर्नाल",
+   "en": "Darnal",
+   "variants": []
+  }
+ ],
+ "uncertain": [
+  {
+   "community": "Vishwakarma",
+   "serial": 54,
+   "ne": "गद्दाल",
+   "reason": "Conjunct in middle is blurry; could be गद्दाल / गड्डाल / गद्याल."
+  },
+  {
+   "community": "Vishwakarma",
+   "serial": 73,
+   "ne": "घर्तीववरे",
+   "reason": "Second/third consonants after घर्ती look like व व; could be घर्तीबबरे."
+  },
+  {
+   "community": "Vishwakarma",
+   "serial": 75,
+   "ne": "घामछत्ल",
+   "reason": "Low-resolution conjunct after छ; reads घामछत्ल but could be घामछुत्ल/घामछल्ल."
+  },
+  {
+   "community": "Vishwakarma",
+   "serial": 81,
+   "ne": "चौठेमार",
+   "reason": "Vowel sign on ठ unclear (ठे vs ठि)."
+  },
+  {
+   "community": "Vishwakarma",
+   "serial": 82,
+   "ne": "चौढेमार",
+   "reason": "Vowel sign on ढ unclear (ढे vs ढि)."
+  },
+  {
+   "community": "Vishwakarma",
+   "serial": 84,
+   "ne": "छामछल्न",
+   "reason": "Final conjunct ल्न blurry; unusual spelling."
+  },
+  {
+   "community": "Vishwakarma",
+   "serial": 96,
+   "ne": "जौंडकामी",
+   "reason": "Nasal mark on जौ (anusvara vs chandrabindu) and the ड are blurry."
+  },
+  {
+   "community": "Vishwakarma",
+   "serial": 97,
+   "ne": "जाब्ली",
+   "reason": "Conjunct could be ब्ल or व्ल (जाव्ली)."
+  },
+  {
+   "community": "Vishwakarma",
+   "serial": 133,
+   "ne": "द्धन्द्रपरे",
+   "reason": "First conjunct looks like द्ध but could be द्व (द्वन्द्रपरे); likely a printed typo."
+  },
+  {
+   "community": "Vishwakarma",
+   "serial": 150,
+   "ne": "पद्धयोती",
+   "reason": "Conjunct द्ध rendered as ligature; 151 is the same name typed as पध्दयोती."
+  },
+  {
+   "community": "Vishwakarma",
+   "serial": 175,
+   "ne": "बर्विजे",
+   "reason": "व vs ब under the repha ambiguous (बर्बिजे)."
+  },
+  {
+   "community": "Vishwakarma",
+   "serial": 195,
+   "ne": "म:रकोहली",
+   "reason": "Printed with a visarga (:) after म, transcribed as printed; probably a typo."
+  },
+  {
+   "community": "Vishwakarma",
+   "serial": 219,
+   "ne": "राजवुर्देल",
+   "reason": "व vs ब ambiguous (राजबुर्देल)."
+  },
+  {
+   "community": "Vishwakarma",
+   "serial": 250,
+   "ne": "ल्थर",
+   "reason": "Unusual initial conjunct ल्थ; reads clearly but looks like a possible typo."
+  },
+  {
+   "community": "Vishwakarma",
+   "serial": 264,
+   "ne": "वि.शी",
+   "reason": "Abbreviation-style entry as printed; meaning unclear (maybe a B.C./Bishwakarma variant)."
+  },
+  {
+   "community": "Vishwakarma",
+   "serial": 298,
+   "ne": "सिडऔरी",
+   "reason": "No dot visible under ड/ङ; could be सिङऔरी (Singauri)."
+  },
+  {
+   "community": "Vishwakarma",
+   "serial": 309,
+   "ne": "सुनचिऔउरी",
+   "reason": "Vowel cluster after चि (औ + उ) is unusual; transcribed as seen."
+  },
+  {
+   "community": "Vishwakarma",
+   "serial": 342,
+   "ne": "सोव",
+   "reason": "Final letter व vs ब (सोब)."
+  },
+  {
+   "community": "Pariyar",
+   "serial": 14,
+   "ne": "करर्णकिर",
+   "reason": "Reads क-र-र्ण-कि-र; could be intended कर्णकिर."
+  },
+  {
+   "community": "Pariyar",
+   "serial": 31,
+   "ne": "कोटाञ्जरी",
+   "reason": "Ligature looks like ञ्ज/ङ्झ; read as ञ्ज given neighbours कोटानजारी/कोटान्जली."
+  }
+ ]
+}

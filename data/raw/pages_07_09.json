@@ -1,0 +1,5941 @@
+{
+ "pages": [
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "contents": "Hill Dalit (क): (6) Chyame 1-4, (7) Pode 1-5, (8) surnames shared with non-Dalits 1-139 (continues on next page)"
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "contents": "Hill Dalit (क) (8) continued 140-214 (end); Madhesi Dalit (ख): (1) Chamar 1-31, (2) Musahar 1-17, (3) Dusadh 1-11"
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "contents": "Madhesi Dalit (ख): (4) Tatma 1-6, (5) Khatwe 1-11, (6) Dhobi 1-41, (7) Batar 1-9, (8) Kori 1-9, (9) Dom 1-16"
+  }
+ ],
+ "headings": [
+  {
+   "pdf_page": 7,
+   "ne": "(६) च्यामे समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(6) Surnames used by the Chyame community"
+  },
+  {
+   "pdf_page": 7,
+   "ne": "(७) पोडे समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(7) Surnames used by the Pode community"
+  },
+  {
+   "pdf_page": 7,
+   "ne": "(८) पहाडी दलित समुदायले प्रयोग गर्ने गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू :-",
+   "en": "(8) Surnames of Dalit communities, used by the Hill Dalit community, that are the same as surnames of non-Dalits"
+  },
+  {
+   "pdf_page": 8,
+   "ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "en": "(Kha) List of surnames used by the Madhesi Dalit community"
+  },
+  {
+   "pdf_page": 8,
+   "ne": "(१) चमार समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(1) Surnames used by the Chamar community"
+  },
+  {
+   "pdf_page": 8,
+   "ne": "(२) मुसहर समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(2) Surnames used by the Musahar community"
+  },
+  {
+   "pdf_page": 8,
+   "ne": "(३) दुसाध समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(3) Surnames used by the Dusadh community"
+  },
+  {
+   "pdf_page": 9,
+   "ne": "(४) तत्मा समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(4) Surnames used by the Tatma community"
+  },
+  {
+   "pdf_page": 9,
+   "ne": "(५) खत्वे समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(5) Surnames used by the Khatwe community"
+  },
+  {
+   "pdf_page": 9,
+   "ne": "(६) धोबी समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(6) Surnames used by the Dhobi community"
+  },
+  {
+   "pdf_page": 9,
+   "ne": "(७) बाँतर समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(7) Surnames used by the Batar (Bantar) community"
+  },
+  {
+   "pdf_page": 9,
+   "ne": "(८) कोरी समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(8) Surnames used by the Kori community"
+  },
+  {
+   "pdf_page": 9,
+   "ne": "(९) डोम समुदायले प्रयोग गर्ने थरहरू :-",
+   "en": "(9) Surnames used by the Dom community"
+  }
+ ],
+ "notes": "Every page carries the running header 'खण्ड ७६) संख्या ३६ नेपाल राजपत्र भाग ५ मिति २०८३।०६।०८' = 'Volume 76, Number 36, Nepal Gazette, Part 5, Date 2083/06/08 (BS)'. Every page footer (grey) reads 'आधिकारिकता मुद्रण विभागबाट प्रमाणित गरिएपछि मात्र लागु हुनेछ।' = 'Will be effective/authoritative only after being certified by the Department of Printing.' Printed gazette page numbers: PDF p7 = १० (10), p8 = ११ (11), p9 = १२ (12). A diagonal grey watermark (Devanagari text, partly 'मुद्रण विभाग...', Department of Printing) overlays the tables. The Hill Dalit (क) region heading is printed on PDF page 1; community groups (6)-(8) on page 7 belong to it. Hill group (8) runs 1-214 across pages 7-8. Lists are alphabetical (Devanagari order), which was used to resolve ब/व ambiguities: e.g. Hill (8) has both बराल(109)/वराल(179), बर्मा(110)/वर्मा(180), बैजु(121)/वैजु(187), बि.शि(116)/वि.शी(183) as separate entries. Romanizations of abbreviations: बि.शि / वि.शी = 'B.K.' style initials (Bishwakarma), बिएल = 'B.L.', वि.सि = 'B.C.', के.सी = 'K.C.' — the 'en' given is the common initialism; these are interpretations.",
+ "entries": [
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chyame",
+   "community_ne": "च्यामे",
+   "community_number": 6,
+   "serial": 1,
+   "ne": "कुचिकार",
+   "en": "Kuchikar",
+   "variants": [
+    "Kuchikaar"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chyame",
+   "community_ne": "च्यामे",
+   "community_number": 6,
+   "serial": 2,
+   "ne": "च्यमखल",
+   "en": "Chyamkhal",
+   "variants": [
+    "Chyamakhal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chyame",
+   "community_ne": "च्यामे",
+   "community_number": 6,
+   "serial": 3,
+   "ne": "च्यामे",
+   "en": "Chyame",
+   "variants": [
+    "Chyamey"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chyame",
+   "community_ne": "च्यामे",
+   "community_number": 6,
+   "serial": 4,
+   "ne": "सुइफर",
+   "en": "Suifar",
+   "variants": [
+    "Suiphar"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Pode",
+   "community_ne": "पोडे",
+   "community_number": 7,
+   "serial": 1,
+   "ne": "जलारी",
+   "en": "Jalari",
+   "variants": [
+    "Jalaari"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Pode",
+   "community_ne": "पोडे",
+   "community_number": 7,
+   "serial": 2,
+   "ne": "जालन्धर",
+   "en": "Jalandhar",
+   "variants": [
+    "Jalandar"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Pode",
+   "community_ne": "पोडे",
+   "community_number": 7,
+   "serial": 3,
+   "ne": "देउला",
+   "en": "Deula",
+   "variants": [
+    "Deyula"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Pode",
+   "community_ne": "पोडे",
+   "community_number": 7,
+   "serial": 4,
+   "ne": "पूजारी",
+   "en": "Pujari",
+   "variants": [
+    "Poojari",
+    "Pujaari"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Pode",
+   "community_ne": "पोडे",
+   "community_number": 7,
+   "serial": 5,
+   "ne": "पोडे",
+   "en": "Pode",
+   "variants": [
+    "Podey",
+    "Pore"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 1,
+   "ne": "अघोरी",
+   "en": "Aghori",
+   "variants": []
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 2,
+   "ne": "अधिकारी",
+   "en": "Adhikari",
+   "variants": [
+    "Adhikary",
+    "Adhikaari"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 3,
+   "ne": "अर्याल",
+   "en": "Aryal",
+   "variants": [
+    "Aryaal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 4,
+   "ne": "आचार्य",
+   "en": "Acharya",
+   "variants": [
+    "Aacharya",
+    "Acharaya"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 5,
+   "ne": "उपाध्याय",
+   "en": "Upadhyay",
+   "variants": [
+    "Upadhyaya",
+    "Upadhaya"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 6,
+   "ne": "उप्रेती",
+   "en": "Upreti",
+   "variants": [
+    "Upreity",
+    "Upretee"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 7,
+   "ne": "उभए",
+   "en": "Ubhae",
+   "variants": [
+    "Ubhaye"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 8,
+   "ne": "ओली",
+   "en": "Oli",
+   "variants": [
+    "Olee"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 9,
+   "ne": "कँडेल",
+   "en": "Kandel",
+   "variants": [
+    "Kandell"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 10,
+   "ne": "कटवाल",
+   "en": "Katwal",
+   "variants": [
+    "Katuwal",
+    "Katawal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 11,
+   "ne": "कटुवाल",
+   "en": "Katuwal",
+   "variants": [
+    "Katwal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 12,
+   "ne": "कर्माचार्य",
+   "en": "Karmacharya",
+   "variants": [
+    "Karmacharaya"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 13,
+   "ne": "कार्की",
+   "en": "Karki",
+   "variants": [
+    "Karkee"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 14,
+   "ne": "किसान",
+   "en": "Kisan",
+   "variants": [
+    "Kishan"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 15,
+   "ne": "कुमाल",
+   "en": "Kumal",
+   "variants": [
+    "Kumaal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 16,
+   "ne": "के.सी",
+   "en": "KC",
+   "variants": [
+    "K.C.",
+    "K.C",
+    "Kc"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 17,
+   "ne": "कैनी",
+   "en": "Kaini",
+   "variants": [
+    "Kainee"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 18,
+   "ne": "कोइराला",
+   "en": "Koirala",
+   "variants": [
+    "Koiraala"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 19,
+   "ne": "कोनाजु",
+   "en": "Konaju",
+   "variants": [
+    "Konaaju"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 20,
+   "ne": "कोहराल",
+   "en": "Kohral",
+   "variants": [
+    "Koharal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 21,
+   "ne": "क्षेत्री",
+   "en": "Kshetri",
+   "variants": [
+    "Chhetri",
+    "Chetri",
+    "Kshetry",
+    "Chhetry"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 22,
+   "ne": "खडगी",
+   "en": "Khadgi",
+   "variants": [
+    "Khadagi",
+    "Khargi"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 23,
+   "ne": "खड्का",
+   "en": "Khadka",
+   "variants": [
+    "Khadga",
+    "Kharka"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 24,
+   "ne": "खड्काथोकी",
+   "en": "Khadkathoki",
+   "variants": [
+    "Khadka Thoki"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 25,
+   "ne": "खड्की",
+   "en": "Khadki",
+   "variants": [
+    "Kharki"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 26,
+   "ne": "खतिवडा",
+   "en": "Khatiwada",
+   "variants": [
+    "Khatiwoda",
+    "Khatibada",
+    "Khatiwara"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 27,
+   "ne": "खत्री",
+   "en": "Khatri",
+   "variants": [
+    "Khatree"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 28,
+   "ne": "खनाल",
+   "en": "Khanal",
+   "variants": [
+    "Khanaal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 29,
+   "ne": "खपाङ्गी",
+   "en": "Khapangi",
+   "variants": [
+    "Khapangee"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 30,
+   "ne": "खरेल",
+   "en": "Kharel",
+   "variants": [
+    "Kharell"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 31,
+   "ne": "खवास",
+   "en": "Khawas",
+   "variants": [
+    "Khawash",
+    "Khabas"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 32,
+   "ne": "खाती",
+   "en": "Khati",
+   "variants": [
+    "Khatee",
+    "Khaati"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 33,
+   "ne": "खान",
+   "en": "Khan",
+   "variants": [
+    "Khaan"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 34,
+   "ne": "गजुरेल",
+   "en": "Gajurel",
+   "variants": [
+    "Gajurell"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 35,
+   "ne": "गडाल",
+   "en": "Gadal",
+   "variants": [
+    "Garal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 36,
+   "ne": "गिरी",
+   "en": "Giri",
+   "variants": [
+    "Gire"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 37,
+   "ne": "गुरुङ",
+   "en": "Gurung",
+   "variants": [
+    "Gurunga"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 38,
+   "ne": "गैरे",
+   "en": "Gaire",
+   "variants": [
+    "Gairey",
+    "Gaira"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 39,
+   "ne": "गोर्खाली",
+   "en": "Gorkhali",
+   "variants": [
+    "Gorkhaly"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 40,
+   "ne": "गौतम",
+   "en": "Gautam",
+   "variants": [
+    "Gautum",
+    "Gotam"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 41,
+   "ne": "घर्तिमगर",
+   "en": "Gharti Magar",
+   "variants": [
+    "Ghartimagar",
+    "Gharti"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 42,
+   "ne": "घले",
+   "en": "Ghale",
+   "variants": [
+    "Ghaley"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 43,
+   "ne": "घिमिरे",
+   "en": "Ghimire",
+   "variants": [
+    "Ghimirey",
+    "Ghimeere"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 44,
+   "ne": "चन्द",
+   "en": "Chand",
+   "variants": [
+    "Chanda"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 45,
+   "ne": "चित्रकार",
+   "en": "Chitrakar",
+   "variants": [
+    "Chitrakaar"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 46,
+   "ne": "चुडाल",
+   "en": "Chudal",
+   "variants": [
+    "Chudaal",
+    "Chural"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 47,
+   "ne": "चौधरी",
+   "en": "Chaudhary",
+   "variants": [
+    "Chaudhari",
+    "Choudhary",
+    "Chaudhry"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 48,
+   "ne": "चौहान",
+   "en": "Chauhan",
+   "variants": [
+    "Chouhan"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 49,
+   "ne": "जोगी",
+   "en": "Jogi",
+   "variants": [
+    "Jogee"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 50,
+   "ne": "जोरी",
+   "en": "Jori",
+   "variants": [
+    "Joree"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 51,
+   "ne": "ज्ञवाली",
+   "en": "Gyawali",
+   "variants": [
+    "Gyawaly",
+    "Gnawali",
+    "Gyanwali"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 52,
+   "ne": "ठगुना",
+   "en": "Thaguna",
+   "variants": [
+    "Thagunna"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 53,
+   "ne": "ठगुन्ना सापकोटा",
+   "en": "Thagunna Sapkota",
+   "variants": [
+    "Thaguna Sapkota"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 54,
+   "ne": "ठाकुर",
+   "en": "Thakur",
+   "variants": [
+    "Thakoor"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 55,
+   "ne": "डाँगी",
+   "en": "Dangi",
+   "variants": [
+    "Daangi"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 56,
+   "ne": "ढकाल",
+   "en": "Dhakal",
+   "variants": [
+    "Dhakaal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 57,
+   "ne": "ढुङ्गाना",
+   "en": "Dhungana",
+   "variants": [
+    "Dhungaana"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 58,
+   "ne": "ढुङ्गेल",
+   "en": "Dhungel",
+   "variants": [
+    "Dhungell"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 59,
+   "ne": "ताम्राकार",
+   "en": "Tamrakar",
+   "variants": [
+    "Tamrakaar"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 60,
+   "ne": "तिमिल्सिना",
+   "en": "Timilsina",
+   "variants": [
+    "Timalsina",
+    "Timilsena"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 61,
+   "ne": "तिमिल्सेना",
+   "en": "Timilsena",
+   "variants": [
+    "Timalsena",
+    "Timilsina"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 62,
+   "ne": "तिवारी",
+   "en": "Tiwari",
+   "variants": [
+    "Tiwary",
+    "Tewari"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 63,
+   "ne": "तुलाधर",
+   "en": "Tuladhar",
+   "variants": [
+    "Tuladar"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 64,
+   "ne": "तुलाधार",
+   "en": "Tuladhar",
+   "variants": [
+    "Tuladhaar"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 65,
+   "ne": "थपलिया",
+   "en": "Thapaliya",
+   "variants": [
+    "Thapalia"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 66,
+   "ne": "थापा",
+   "en": "Thapa",
+   "variants": [
+    "Thaapa"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 67,
+   "ne": "थापामगर",
+   "en": "Thapa Magar",
+   "variants": [
+    "Thapamagar"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 68,
+   "ne": "दंगाल",
+   "en": "Dangal",
+   "variants": [
+    "Dangaal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 69,
+   "ne": "दराई",
+   "en": "Darai",
+   "variants": [
+    "Daraai"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 70,
+   "ne": "दवाडी",
+   "en": "Dawadi",
+   "variants": [
+    "Dhawadi",
+    "Dabadi"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 71,
+   "ne": "दाहाल",
+   "en": "Dahal",
+   "variants": [
+    "Dahaal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 72,
+   "ne": "दुधपोखरेल",
+   "en": "Dudhpokharel",
+   "variants": [
+    "Dudh Pokharel"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 73,
+   "ne": "दुलाल",
+   "en": "Dulal",
+   "variants": [
+    "Dulaal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 74,
+   "ne": "देउला",
+   "en": "Deula",
+   "variants": [
+    "Deyula"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 75,
+   "ne": "देउलापाती",
+   "en": "Deulapati",
+   "variants": [
+    "Deulapaati"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 76,
+   "ne": "देवकोटा",
+   "en": "Devkota",
+   "variants": [
+    "Dewkota",
+    "Debkota"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 77,
+   "ne": "धमला",
+   "en": "Dhamala",
+   "variants": [
+    "Dhamla"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 78,
+   "ne": "धामी",
+   "en": "Dhami",
+   "variants": [
+    "Dhaami"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 79,
+   "ne": "धिताल",
+   "en": "Dhital",
+   "variants": [
+    "Dhitaal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 80,
+   "ne": "नगरकोटी",
+   "en": "Nagarkoti",
+   "variants": [
+    "Nagarkotee"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 81,
+   "ne": "निरौला",
+   "en": "Niraula",
+   "variants": [
+    "Nirola"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 82,
+   "ne": "नेपाल",
+   "en": "Nepal",
+   "variants": [
+    "Nepaal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 83,
+   "ne": "नेपाली",
+   "en": "Nepali",
+   "variants": [
+    "Nepaly"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 84,
+   "ne": "नेवा",
+   "en": "Newa",
+   "variants": [
+    "Neva"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 85,
+   "ne": "न्यौपाने",
+   "en": "Neupane",
+   "variants": [
+    "Neupaney",
+    "Nyaupane",
+    "Niraupane"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 86,
+   "ne": "पछाई",
+   "en": "Pachhai",
+   "variants": [
+    "Pachai"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 87,
+   "ne": "पन्त",
+   "en": "Pant",
+   "variants": [
+    "Panta"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 88,
+   "ne": "पन्थी",
+   "en": "Panthi",
+   "variants": [
+    "Panthee"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 89,
+   "ne": "पराजुली",
+   "en": "Parajuli",
+   "variants": [
+    "Parajulee"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 90,
+   "ne": "परासिनी",
+   "en": "Parasini",
+   "variants": [
+    "Parasinee"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 91,
+   "ne": "पहरी",
+   "en": "Pahari",
+   "variants": [
+    "Pahary"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 92,
+   "ne": "पहाडी",
+   "en": "Pahadi",
+   "variants": [
+    "Pahari",
+    "Pahaadi"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 93,
+   "ne": "पाण्डे",
+   "en": "Pandey",
+   "variants": [
+    "Pande",
+    "Panday"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 94,
+   "ne": "पुन",
+   "en": "Pun",
+   "variants": [
+    "Poon"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 95,
+   "ne": "पुनमगर",
+   "en": "Pun Magar",
+   "variants": [
+    "Punmagar"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 96,
+   "ne": "पुरी",
+   "en": "Puri",
+   "variants": [
+    "Poori"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 97,
+   "ne": "पुरूष",
+   "en": "Purush",
+   "variants": [
+    "Purus"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 98,
+   "ne": "पुलामी",
+   "en": "Pulami",
+   "variants": [
+    "Pulaami"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 99,
+   "ne": "पोखरेल",
+   "en": "Pokharel",
+   "variants": [
+    "Pokhrel"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 100,
+   "ne": "पोखेल",
+   "en": "Pokhel",
+   "variants": [
+    "Pokhell"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 101,
+   "ne": "पौडेल",
+   "en": "Paudel",
+   "variants": [
+    "Poudel",
+    "Paudyal",
+    "Poudyal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 102,
+   "ne": "प्रधान",
+   "en": "Pradhan",
+   "variants": [
+    "Pradhaan"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 103,
+   "ne": "बगाले",
+   "en": "Bagale",
+   "variants": [
+    "Bagaley"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 104,
+   "ne": "बगालेथापा",
+   "en": "Bagale Thapa",
+   "variants": [
+    "Bagalethapa"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 105,
+   "ne": "बडु",
+   "en": "Badu",
+   "variants": [
+    "Baduu"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 106,
+   "ne": "बनेपाली",
+   "en": "Banepali",
+   "variants": [
+    "Banepaly"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 107,
+   "ne": "बन्जाडा",
+   "en": "Banjada",
+   "variants": [
+    "Banjara"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 108,
+   "ne": "बन्जाडे",
+   "en": "Banjade",
+   "variants": [
+    "Banjare"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 109,
+   "ne": "बराल",
+   "en": "Baral",
+   "variants": [
+    "Barall"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 110,
+   "ne": "बर्मा",
+   "en": "Barma",
+   "variants": [
+    "Burma",
+    "Varma"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 111,
+   "ne": "बसेल",
+   "en": "Basel",
+   "variants": [
+    "Bashel"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 112,
+   "ne": "बस्नेत",
+   "en": "Basnet",
+   "variants": [
+    "Basnyat",
+    "Basneth"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 113,
+   "ne": "बस्याल",
+   "en": "Basyal",
+   "variants": [
+    "Basyaal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 114,
+   "ne": "बानिया",
+   "en": "Baniya",
+   "variants": [
+    "Bania"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 115,
+   "ne": "बास्कोटा",
+   "en": "Baskota",
+   "variants": [
+    "Bashkota"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 116,
+   "ne": "बि.शि",
+   "en": "BK",
+   "variants": [
+    "B.K.",
+    "B.K",
+    "Bishwokarma"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 117,
+   "ne": "बिएल",
+   "en": "BL",
+   "variants": [
+    "B.L.",
+    "Biel"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 118,
+   "ne": "बुढाथोकी",
+   "en": "Budhathoki",
+   "variants": [
+    "Budathoki",
+    "Budhathoky"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 119,
+   "ne": "बुढामगर",
+   "en": "Budha Magar",
+   "variants": [
+    "Budhamagar"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 120,
+   "ne": "बुर्लाकोटी",
+   "en": "Burlakoti",
+   "variants": [
+    "Burlakotee"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 121,
+   "ne": "बैजु",
+   "en": "Baiju",
+   "variants": [
+    "Baijoo"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 122,
+   "ne": "बैरागी",
+   "en": "Bairagi",
+   "variants": [
+    "Bairaagi"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 123,
+   "ne": "बोगटी",
+   "en": "Bogati",
+   "variants": [
+    "Bogatee"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 124,
+   "ne": "बोटे",
+   "en": "Bote",
+   "variants": [
+    "Botey"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 125,
+   "ne": "बोहरा",
+   "en": "Bohara",
+   "variants": [
+    "Bohra"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 126,
+   "ne": "बोहोरा",
+   "en": "Bohora",
+   "variants": [
+    "Bohara"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 127,
+   "ne": "भट्ट",
+   "en": "Bhatt",
+   "variants": [
+    "Bhatta",
+    "Bhat"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 128,
+   "ne": "भट्टराई",
+   "en": "Bhattarai",
+   "variants": [
+    "Bhattrai"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 129,
+   "ne": "भौंक",
+   "en": "Bhaunk",
+   "variants": [
+    "Bhauk",
+    "Bhounk"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 130,
+   "ne": "भारती",
+   "en": "Bharati",
+   "variants": [
+    "Bharti"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 131,
+   "ne": "भुजेल",
+   "en": "Bhujel",
+   "variants": [
+    "Bhujell"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 132,
+   "ne": "भुर्तेल",
+   "en": "Bhurtel",
+   "variants": [
+    "Bhurtyal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 133,
+   "ne": "भुषाल",
+   "en": "Bhusal",
+   "variants": [
+    "Bhushal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 134,
+   "ne": "भुसाल",
+   "en": "Bhusal",
+   "variants": [
+    "Bhushal"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 135,
+   "ne": "भूमि",
+   "en": "Bhumi",
+   "variants": [
+    "Bhoomi"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 136,
+   "ne": "मगन्त",
+   "en": "Magant",
+   "variants": [
+    "Maganta"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 137,
+   "ne": "मगर",
+   "en": "Magar",
+   "variants": [
+    "Magarr"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 138,
+   "ne": "मजाली",
+   "en": "Majali",
+   "variants": [
+    "Majaali"
+   ]
+  },
+  {
+   "pdf_page": 7,
+   "gazette_page": 10,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 139,
+   "ne": "मडंल",
+   "en": "Mandal",
+   "variants": [
+    "Madal"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 140,
+   "ne": "मण्डल",
+   "en": "Mandal",
+   "variants": [
+    "Mondal"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 141,
+   "ne": "मरासिनी",
+   "en": "Marasini",
+   "variants": [
+    "Marasinee"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 142,
+   "ne": "मल्ल",
+   "en": "Malla",
+   "variants": [
+    "Mall"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 143,
+   "ne": "मल्लीक",
+   "en": "Mallik",
+   "variants": [
+    "Malik",
+    "Mallick"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 144,
+   "ne": "महत",
+   "en": "Mahat",
+   "variants": [
+    "Mahath"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 145,
+   "ne": "महता",
+   "en": "Mahata",
+   "variants": [
+    "Mehta"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 146,
+   "ne": "महतो",
+   "en": "Mahato",
+   "variants": [
+    "Mahatto"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 147,
+   "ne": "महर",
+   "en": "Mahar",
+   "variants": [
+    "Mahara"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 148,
+   "ne": "महरा",
+   "en": "Mahara",
+   "variants": [
+    "Mahra"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 149,
+   "ne": "माझी",
+   "en": "Majhi",
+   "variants": [
+    "Maajhi",
+    "Manjhi"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 150,
+   "ne": "मुडलेकार्की",
+   "en": "Mudle Karki",
+   "variants": [
+    "Mudlekarki"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 151,
+   "ne": "मैनाली",
+   "en": "Mainali",
+   "variants": [
+    "Mainaly"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 152,
+   "ne": "यादव",
+   "en": "Yadav",
+   "variants": [
+    "Yadab",
+    "Yadaw"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 153,
+   "ne": "रजक",
+   "en": "Rajak",
+   "variants": [
+    "Rajjak"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 154,
+   "ne": "राई",
+   "en": "Rai",
+   "variants": [
+    "Raai"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 155,
+   "ne": "राउत",
+   "en": "Raut",
+   "variants": [
+    "Rawat"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 156,
+   "ne": "राजवंशी",
+   "en": "Rajbanshi",
+   "variants": [
+    "Rajbansi",
+    "Rajvanshi",
+    "Rajwanshi"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 157,
+   "ne": "राजी",
+   "en": "Raji",
+   "variants": [
+    "Raajee"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 158,
+   "ne": "राठाले",
+   "en": "Rathale",
+   "variants": [
+    "Rathaley"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 159,
+   "ne": "राठौर",
+   "en": "Rathaur",
+   "variants": [
+    "Rathore",
+    "Rathour"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 160,
+   "ne": "राणा",
+   "en": "Rana",
+   "variants": [
+    "Raana"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 161,
+   "ne": "राना",
+   "en": "Rana",
+   "variants": [
+    "Raana"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 162,
+   "ne": "रानाभाट",
+   "en": "Ranabhat",
+   "variants": [
+    "Rana Bhat"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 163,
+   "ne": "रानाभाड",
+   "en": "Ranabhad",
+   "variants": [
+    "Ranabhat"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 164,
+   "ne": "राय",
+   "en": "Rai",
+   "variants": [
+    "Ray",
+    "Roy"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 165,
+   "ne": "रिजाल",
+   "en": "Rijal",
+   "variants": [
+    "Rijaal"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 166,
+   "ne": "रिमाल",
+   "en": "Rimal",
+   "variants": [
+    "Rimaal"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 167,
+   "ne": "रिसाल",
+   "en": "Risal",
+   "variants": [
+    "Rishal"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 168,
+   "ne": "रोका",
+   "en": "Roka",
+   "variants": [
+    "Rokaa"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 169,
+   "ne": "रोकाया",
+   "en": "Rokaya",
+   "variants": [
+    "Rokaaya"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 170,
+   "ne": "रोक्का",
+   "en": "Rokka",
+   "variants": [
+    "Roka"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 171,
+   "ne": "रोक्का शाही",
+   "en": "Rokka Shahi",
+   "variants": [
+    "Rokkashahi",
+    "Roka Shahi"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 172,
+   "ne": "लमसाल",
+   "en": "Lamsal",
+   "variants": [
+    "Lamasal"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 173,
+   "ne": "लम्साल",
+   "en": "Lamsal",
+   "variants": [
+    "Lamsaal"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 174,
+   "ne": "लाखे",
+   "en": "Lakhe",
+   "variants": [
+    "Lakhey"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 175,
+   "ne": "लामा",
+   "en": "Lama",
+   "variants": [
+    "Laama"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 176,
+   "ne": "लामिछाने",
+   "en": "Lamichhane",
+   "variants": [
+    "Lamichane",
+    "Lamichhaney"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 177,
+   "ne": "लुइटेल",
+   "en": "Luitel",
+   "variants": [
+    "Luintel",
+    "Lwitel"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 178,
+   "ne": "लोहनी",
+   "en": "Lohani",
+   "variants": [
+    "Lohanee"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 179,
+   "ne": "वराल",
+   "en": "Baral",
+   "variants": [
+    "Waral",
+    "Varal"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 180,
+   "ne": "वर्मा",
+   "en": "Verma",
+   "variants": [
+    "Varma",
+    "Barma",
+    "Burma"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 181,
+   "ne": "वाग्ले",
+   "en": "Wagle",
+   "variants": [
+    "Bagle",
+    "Wagley",
+    "Vagle"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 182,
+   "ne": "वास्ताकोटी",
+   "en": "Bastakoti",
+   "variants": [
+    "Wastakoti",
+    "Vastakoti"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 183,
+   "ne": "वि.शी",
+   "en": "BK",
+   "variants": [
+    "B.K.",
+    "V.K.",
+    "Bishwokarma"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 184,
+   "ne": "वि.सि",
+   "en": "BC",
+   "variants": [
+    "B.C.",
+    "V.C."
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 185,
+   "ne": "विटालु",
+   "en": "Bitalu",
+   "variants": [
+    "Witalu",
+    "Vitalu"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 186,
+   "ne": "विष्ट",
+   "en": "Bista",
+   "variants": [
+    "Bisht",
+    "Bist",
+    "Vista"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 187,
+   "ne": "वैजु",
+   "en": "Baiju",
+   "variants": [
+    "Waiju",
+    "Vaiju"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 188,
+   "ne": "वैश्य",
+   "en": "Vaishya",
+   "variants": [
+    "Baishya",
+    "Vaisya",
+    "Vaishy"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 189,
+   "ne": "शर्मा",
+   "en": "Sharma",
+   "variants": [
+    "Sarma"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 190,
+   "ne": "शाक्य",
+   "en": "Shakya",
+   "variants": [
+    "Sakya"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 191,
+   "ne": "शाह",
+   "en": "Shah",
+   "variants": [
+    "Sah"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 192,
+   "ne": "शाही",
+   "en": "Shahi",
+   "variants": [
+    "Sahi"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 193,
+   "ne": "शिवाकोटी",
+   "en": "Shivakoti",
+   "variants": [
+    "Sivakoti",
+    "Shiwakoti"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 194,
+   "ne": "शिह",
+   "en": "Sih",
+   "variants": [
+    "Shih"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 195,
+   "ne": "श्रेष्ठ",
+   "en": "Shrestha",
+   "variants": [
+    "Shresth",
+    "Srestha"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 196,
+   "ne": "सँग्रौला",
+   "en": "Sangraula",
+   "variants": [
+    "Sangroula"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 197,
+   "ne": "सत्याल",
+   "en": "Satyal",
+   "variants": [
+    "Satyaal"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 198,
+   "ne": "सपकोटा",
+   "en": "Sapkota",
+   "variants": [
+    "Sapakota"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 199,
+   "ne": "समाल",
+   "en": "Samal",
+   "variants": [
+    "Samaal"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 200,
+   "ne": "साउद",
+   "en": "Saud",
+   "variants": [
+    "Saut"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 201,
+   "ne": "सान",
+   "en": "San",
+   "variants": [
+    "Saan"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 202,
+   "ne": "सापकोटा",
+   "en": "Sapkota",
+   "variants": [
+    "Saapkota"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 203,
+   "ne": "साह",
+   "en": "Sah",
+   "variants": [
+    "Shah",
+    "Saha"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 204,
+   "ne": "साहु",
+   "en": "Sahu",
+   "variants": [
+    "Sahoo"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 205,
+   "ne": "सिंह",
+   "en": "Singh",
+   "variants": [
+    "Simha",
+    "Sinha"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 206,
+   "ne": "सिजापती",
+   "en": "Sijapati",
+   "variants": [
+    "Sijapaty"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 207,
+   "ne": "सिलवाल",
+   "en": "Silwal",
+   "variants": [
+    "Silwaal",
+    "Shilwal"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 208,
+   "ne": "सुनुवार",
+   "en": "Sunuwar",
+   "variants": [
+    "Sunwar"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 209,
+   "ne": "सुमार्गी",
+   "en": "Sumargi",
+   "variants": [
+    "Sumargee"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 210,
+   "ne": "सुवेदी",
+   "en": "Subedi",
+   "variants": [
+    "Subedee",
+    "Suvedi",
+    "Shubedi"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 211,
+   "ne": "सेजवाल",
+   "en": "Sejwal",
+   "variants": [
+    "Sejuwal"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 212,
+   "ne": "सेन",
+   "en": "Sen",
+   "variants": [
+    "Sain"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 213,
+   "ne": "स्त्री",
+   "en": "Stri",
+   "variants": [
+    "Stree"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Hill Dalit",
+   "region_ne": "(क) पहाडी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "community_ne": "गैर दलितका थरसँग मिल्ने दलित समुदायका थरहरू",
+   "community_number": 8,
+   "serial": 214,
+   "ne": "हमाल",
+   "en": "Hamal",
+   "variants": [
+    "Hamaal"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 1,
+   "ne": "अनार्य",
+   "en": "Anarya",
+   "variants": [
+    "Anaarya"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 2,
+   "ne": "अभियान",
+   "en": "Abhiyan",
+   "variants": [
+    "Abhiyaan"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 3,
+   "ne": "अम्बेडकर",
+   "en": "Ambedkar",
+   "variants": [
+    "Ambedakar"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 4,
+   "ne": "आनन्द",
+   "en": "Anand",
+   "variants": [
+    "Ananda",
+    "Aanand"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 5,
+   "ne": "आर्य",
+   "en": "Arya",
+   "variants": [
+    "Aarya"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 6,
+   "ne": "आशियानाङ",
+   "en": "Ashiyanang",
+   "variants": [
+    "Ashiyanag",
+    "Asiyanang"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 7,
+   "ne": "कोरी",
+   "en": "Kori",
+   "variants": [
+    "Koree"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 8,
+   "ne": "चमकटिया",
+   "en": "Chamkatiya",
+   "variants": [
+    "Chamakatiya"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 9,
+   "ne": "चमार",
+   "en": "Chamar",
+   "variants": [
+    "Chamaar"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 10,
+   "ne": "दास",
+   "en": "Das",
+   "variants": [
+    "Dash",
+    "Daas"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 11,
+   "ne": "नागबंशी",
+   "en": "Nagbanshi",
+   "variants": [
+    "Nagvanshi",
+    "Nagbansi",
+    "Nagwanshi"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 12,
+   "ne": "निगम",
+   "en": "Nigam",
+   "variants": []
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 13,
+   "ne": "बौद्ध",
+   "en": "Bauddha",
+   "variants": [
+    "Baudha",
+    "Boudha"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 14,
+   "ne": "महरा",
+   "en": "Mahara",
+   "variants": [
+    "Mahra"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 15,
+   "ne": "महलियार",
+   "en": "Mahaliyar",
+   "variants": [
+    "Mahliyar"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 16,
+   "ne": "मेहर",
+   "en": "Mehar",
+   "variants": [
+    "Mehra"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 17,
+   "ne": "मेहरा",
+   "en": "Mehra",
+   "variants": [
+    "Mehara"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 18,
+   "ne": "मोची",
+   "en": "Mochi",
+   "variants": [
+    "Mochee"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 19,
+   "ne": "रंजन",
+   "en": "Ranjan",
+   "variants": [
+    "Ranjann"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 20,
+   "ne": "रञ्जन",
+   "en": "Ranjan",
+   "variants": []
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 21,
+   "ne": "रविदरिया",
+   "en": "Ravidariya",
+   "variants": [
+    "Rabidariya"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 22,
+   "ne": "रविदास",
+   "en": "Ravidas",
+   "variants": [
+    "Rabidas",
+    "Raidas"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 23,
+   "ne": "राजकुमारी",
+   "en": "Rajkumari",
+   "variants": [
+    "Raj Kumari"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 24,
+   "ne": "राम",
+   "en": "Ram",
+   "variants": [
+    "Raam"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 25,
+   "ne": "राव",
+   "en": "Rao",
+   "variants": [
+    "Raw",
+    "Rav"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 26,
+   "ne": "रैदास",
+   "en": "Raidas",
+   "variants": [
+    "Raidash"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 27,
+   "ne": "लोना",
+   "en": "Lona",
+   "variants": [
+    "Lonaa"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 28,
+   "ne": "लोनाचमार",
+   "en": "Lona Chamar",
+   "variants": [
+    "Lonachamar"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 29,
+   "ne": "विश्वास",
+   "en": "Biswas",
+   "variants": [
+    "Bishwas",
+    "Vishwas",
+    "Biswash"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 30,
+   "ne": "सलामी",
+   "en": "Salami",
+   "variants": [
+    "Salaami"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Chamar",
+   "community_ne": "चमार",
+   "community_number": 1,
+   "serial": 31,
+   "ne": "हरिजन",
+   "en": "Harijan",
+   "variants": [
+    "Harijaan"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Musahar",
+   "community_ne": "मुसहर",
+   "community_number": 2,
+   "serial": 1,
+   "ne": "ऋषि",
+   "en": "Rishi",
+   "variants": [
+    "Rishee",
+    "Rishy"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Musahar",
+   "community_ne": "मुसहर",
+   "community_number": 2,
+   "serial": 2,
+   "ne": "ऋषिदेव",
+   "en": "Rishidev",
+   "variants": [
+    "Rishi Dev",
+    "Rishidew",
+    "Rishideb"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Musahar",
+   "community_ne": "मुसहर",
+   "community_number": 2,
+   "serial": 3,
+   "ne": "ऋषिबंशी",
+   "en": "Rishibanshi",
+   "variants": [
+    "Rishivanshi",
+    "Rishibansi"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Musahar",
+   "community_ne": "मुसहर",
+   "community_number": 2,
+   "serial": 4,
+   "ne": "कहरिँया",
+   "en": "Kahariya",
+   "variants": [
+    "Kahariyan"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Musahar",
+   "community_ne": "मुसहर",
+   "community_number": 2,
+   "serial": 5,
+   "ne": "ढोलबाजा",
+   "en": "Dholbaja",
+   "variants": [
+    "Dholvaja"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Musahar",
+   "community_ne": "मुसहर",
+   "community_number": 2,
+   "serial": 6,
+   "ne": "तिरासक",
+   "en": "Tirasak",
+   "variants": [
+    "Tirashak"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Musahar",
+   "community_ne": "मुसहर",
+   "community_number": 2,
+   "serial": 7,
+   "ne": "तिरुहुतिया",
+   "en": "Tiruhutiya",
+   "variants": [
+    "Tiruhutia"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Musahar",
+   "community_ne": "मुसहर",
+   "community_number": 2,
+   "serial": 8,
+   "ne": "भदरी",
+   "en": "Bhadari",
+   "variants": [
+    "Bhadri"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Musahar",
+   "community_ne": "मुसहर",
+   "community_number": 2,
+   "serial": 9,
+   "ne": "भुइया",
+   "en": "Bhuiya",
+   "variants": [
+    "Bhuiyan",
+    "Bhuinya"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Musahar",
+   "community_ne": "मुसहर",
+   "community_number": 2,
+   "serial": 10,
+   "ne": "मधैया",
+   "en": "Madhaiya",
+   "variants": [
+    "Madhaiyaa"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Musahar",
+   "community_ne": "मुसहर",
+   "community_number": 2,
+   "serial": 11,
+   "ne": "माझी",
+   "en": "Majhi",
+   "variants": [
+    "Manjhi",
+    "Maajhi"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Musahar",
+   "community_ne": "मुसहर",
+   "community_number": 2,
+   "serial": 12,
+   "ne": "मुसहर",
+   "en": "Musahar",
+   "variants": [
+    "Mushahar"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Musahar",
+   "community_ne": "मुसहर",
+   "community_number": 2,
+   "serial": 13,
+   "ne": "रिखिकुल",
+   "en": "Rikhikul",
+   "variants": [
+    "Rikhikool"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Musahar",
+   "community_ne": "मुसहर",
+   "community_number": 2,
+   "serial": 14,
+   "ne": "वनवासी",
+   "en": "Banbasi",
+   "variants": [
+    "Banwasi",
+    "Vanvasi",
+    "Vanbasi"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Musahar",
+   "community_ne": "मुसहर",
+   "community_number": 2,
+   "serial": 15,
+   "ne": "सदा",
+   "en": "Sada",
+   "variants": [
+    "Sadaa"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Musahar",
+   "community_ne": "मुसहर",
+   "community_number": 2,
+   "serial": 16,
+   "ne": "सदाय",
+   "en": "Saday",
+   "variants": [
+    "Sadaya"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Musahar",
+   "community_ne": "मुसहर",
+   "community_number": 2,
+   "serial": 17,
+   "ne": "हेमराम",
+   "en": "Hemram",
+   "variants": [
+    "Hem Ram"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dusadh",
+   "community_ne": "दुसाध",
+   "community_number": 3,
+   "serial": 1,
+   "ne": "गहलोत",
+   "en": "Gahlot",
+   "variants": [
+    "Gehlot",
+    "Gahalot"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dusadh",
+   "community_ne": "दुसाध",
+   "community_number": 3,
+   "serial": 2,
+   "ne": "दुसाद",
+   "en": "Dusad",
+   "variants": [
+    "Dushad"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dusadh",
+   "community_ne": "दुसाध",
+   "community_number": 3,
+   "serial": 3,
+   "ne": "दुसाध",
+   "en": "Dusadh",
+   "variants": [
+    "Dushadh"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dusadh",
+   "community_ne": "दुसाध",
+   "community_number": 3,
+   "serial": 4,
+   "ne": "पासमान",
+   "en": "Pasman",
+   "variants": [
+    "Paasman"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dusadh",
+   "community_ne": "दुसाध",
+   "community_number": 3,
+   "serial": 5,
+   "ne": "पासवान",
+   "en": "Paswan",
+   "variants": [
+    "Paswaan",
+    "Pasawan"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dusadh",
+   "community_ne": "दुसाध",
+   "community_number": 3,
+   "serial": 6,
+   "ne": "प्रियदर्शी",
+   "en": "Priyadarshi",
+   "variants": [
+    "Priyadarsi"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dusadh",
+   "community_ne": "दुसाध",
+   "community_number": 3,
+   "serial": 7,
+   "ne": "राम",
+   "en": "Ram",
+   "variants": [
+    "Raam"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dusadh",
+   "community_ne": "दुसाध",
+   "community_number": 3,
+   "serial": 8,
+   "ne": "हजरा",
+   "en": "Hajara",
+   "variants": [
+    "Hajra",
+    "Hazra"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dusadh",
+   "community_ne": "दुसाध",
+   "community_number": 3,
+   "serial": 9,
+   "ne": "हजारा",
+   "en": "Hajara",
+   "variants": [
+    "Hazara"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dusadh",
+   "community_ne": "दुसाध",
+   "community_number": 3,
+   "serial": 10,
+   "ne": "हजारी",
+   "en": "Hajari",
+   "variants": [
+    "Hazari"
+   ]
+  },
+  {
+   "pdf_page": 8,
+   "gazette_page": 11,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dusadh",
+   "community_ne": "दुसाध",
+   "community_number": 3,
+   "serial": 11,
+   "ne": "हरिजन",
+   "en": "Harijan",
+   "variants": [
+    "Harijaan"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Tatma",
+   "community_ne": "तत्मा",
+   "community_number": 4,
+   "serial": 1,
+   "ne": "कनौजिया",
+   "en": "Kanaujiya",
+   "variants": [
+    "Kanojiya",
+    "Kanojia"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Tatma",
+   "community_ne": "तत्मा",
+   "community_number": 4,
+   "serial": 2,
+   "ne": "तत्मा",
+   "en": "Tatma",
+   "variants": [
+    "Tatmaa"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Tatma",
+   "community_ne": "तत्मा",
+   "community_number": 4,
+   "serial": 3,
+   "ne": "ताँती",
+   "en": "Tanti",
+   "variants": [
+    "Taanti"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Tatma",
+   "community_ne": "तत्मा",
+   "community_number": 4,
+   "serial": 4,
+   "ne": "दास",
+   "en": "Das",
+   "variants": [
+    "Dash",
+    "Daas"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Tatma",
+   "community_ne": "तत्मा",
+   "community_number": 4,
+   "serial": 5,
+   "ne": "पात",
+   "en": "Pat",
+   "variants": [
+    "Paat"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Tatma",
+   "community_ne": "तत्मा",
+   "community_number": 4,
+   "serial": 6,
+   "ne": "बनौजिया",
+   "en": "Banaujiya",
+   "variants": [
+    "Banojiya"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Khatwe",
+   "community_ne": "खत्वे",
+   "community_number": 5,
+   "serial": 1,
+   "ne": "कपुर",
+   "en": "Kapur",
+   "variants": [
+    "Kapoor"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Khatwe",
+   "community_ne": "खत्वे",
+   "community_number": 5,
+   "serial": 2,
+   "ne": "खङ्ग",
+   "en": "Khang",
+   "variants": [
+    "Khanga"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Khatwe",
+   "community_ne": "खत्वे",
+   "community_number": 5,
+   "serial": 3,
+   "ne": "खत्वे",
+   "en": "Khatwe",
+   "variants": [
+    "Khatbe",
+    "Khatway"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Khatwe",
+   "community_ne": "खत्वे",
+   "community_number": 5,
+   "serial": 4,
+   "ne": "खनार",
+   "en": "Khanar",
+   "variants": [
+    "Khanaar"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Khatwe",
+   "community_ne": "खत्वे",
+   "community_number": 5,
+   "serial": 5,
+   "ne": "चौपाल",
+   "en": "Chaupal",
+   "variants": [
+    "Choupal"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Khatwe",
+   "community_ne": "खत्वे",
+   "community_number": 5,
+   "serial": 6,
+   "ne": "धानुक",
+   "en": "Dhanuk",
+   "variants": [
+    "Dhaanuk"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Khatwe",
+   "community_ne": "खत्वे",
+   "community_number": 5,
+   "serial": 7,
+   "ne": "बेल्दार",
+   "en": "Beldar",
+   "variants": [
+    "Beldaar"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Khatwe",
+   "community_ne": "खत्वे",
+   "community_number": 5,
+   "serial": 8,
+   "ne": "बोल्दार",
+   "en": "Boldar",
+   "variants": [
+    "Boldaar"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Khatwe",
+   "community_ne": "खत्वे",
+   "community_number": 5,
+   "serial": 9,
+   "ne": "मडंल",
+   "en": "Mandal",
+   "variants": [
+    "Madal"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Khatwe",
+   "community_ne": "खत्वे",
+   "community_number": 5,
+   "serial": 10,
+   "ne": "मण्डल",
+   "en": "Mandal",
+   "variants": [
+    "Mondal"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Khatwe",
+   "community_ne": "खत्वे",
+   "community_number": 5,
+   "serial": 11,
+   "ne": "सिहुल",
+   "en": "Sihul",
+   "variants": [
+    "Sihool"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 1,
+   "ne": "आर्य",
+   "en": "Arya",
+   "variants": [
+    "Aarya"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 2,
+   "ne": "आर्या",
+   "en": "Arya",
+   "variants": [
+    "Aarya"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 3,
+   "ne": "एसर",
+   "en": "Esar",
+   "variants": [
+    "Eshar"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 4,
+   "ne": "कनेजीया",
+   "en": "Kanejiya",
+   "variants": [
+    "Kanejia"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 5,
+   "ne": "कनैजिया",
+   "en": "Kanaijiya",
+   "variants": [
+    "Kanaijia"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 6,
+   "ne": "कनौजीया",
+   "en": "Kanaujiya",
+   "variants": [
+    "Kanojiya",
+    "Kanojia"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 7,
+   "ne": "कनौनियाङ",
+   "en": "Kanauniyang",
+   "variants": [
+    "Kanoniyang"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 8,
+   "ne": "कुशबाडिया",
+   "en": "Kushbadiya",
+   "variants": [
+    "Kushwadiya",
+    "Kusbadiya"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 9,
+   "ne": "कुशवडिया",
+   "en": "Kushwadiya",
+   "variants": [
+    "Kushbadiya",
+    "Kushwariya"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 10,
+   "ne": "छिपी",
+   "en": "Chhipi",
+   "variants": [
+    "Chipi"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 11,
+   "ne": "दास",
+   "en": "Das",
+   "variants": [
+    "Dash",
+    "Daas"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 12,
+   "ne": "धवन",
+   "en": "Dhawan",
+   "variants": [
+    "Dhavan"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 13,
+   "ne": "धवल",
+   "en": "Dhawal",
+   "variants": [
+    "Dhaval"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 14,
+   "ne": "धवला",
+   "en": "Dhawala",
+   "variants": [
+    "Dhavala"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 15,
+   "ne": "धावी",
+   "en": "Dhawi",
+   "variants": [
+    "Dhavi"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 16,
+   "ne": "धोबी",
+   "en": "Dhobi",
+   "variants": [
+    "Dhowi",
+    "Dhobee"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 17,
+   "ne": "निर्मलकार",
+   "en": "Nirmalkar",
+   "variants": [
+    "Nirmalakar"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 18,
+   "ne": "पत्थरकट्टा",
+   "en": "Pattharkatta",
+   "variants": [
+    "Patharkatta"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 19,
+   "ne": "पथिक",
+   "en": "Pathik",
+   "variants": [
+    "Pathick"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 20,
+   "ne": "बरुण",
+   "en": "Barun",
+   "variants": [
+    "Varun",
+    "Baruna"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 21,
+   "ne": "बेठा",
+   "en": "Betha",
+   "variants": [
+    "Baitha"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 22,
+   "ne": "बैठा",
+   "en": "Baitha",
+   "variants": [
+    "Baithaa"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 23,
+   "ne": "मंगी",
+   "en": "Mangi",
+   "variants": [
+    "Mangee"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 24,
+   "ne": "मगता",
+   "en": "Magata",
+   "variants": [
+    "Magta"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 25,
+   "ne": "मङ्गी",
+   "en": "Mangi",
+   "variants": [
+    "Mangee"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 26,
+   "ne": "मधेसीया",
+   "en": "Madhesiya",
+   "variants": [
+    "Madheshiya",
+    "Madhesia"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 27,
+   "ne": "मधैया",
+   "en": "Madhaiya",
+   "variants": [
+    "Madhaiyaa"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 28,
+   "ne": "माहुत",
+   "en": "Mahut",
+   "variants": [
+    "Mahoot"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 29,
+   "ne": "मेहता",
+   "en": "Mehta",
+   "variants": [
+    "Mehata"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 30,
+   "ne": "रजक",
+   "en": "Rajak",
+   "variants": [
+    "Rajjak"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 31,
+   "ne": "रत्ना",
+   "en": "Ratna",
+   "variants": [
+    "Ratnaa"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 32,
+   "ne": "रमण",
+   "en": "Raman",
+   "variants": [
+    "Ramana"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 33,
+   "ne": "रमन",
+   "en": "Raman",
+   "variants": [
+    "Ramann"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 34,
+   "ne": "राजधोब",
+   "en": "Rajdhob",
+   "variants": [
+    "Raj Dhob"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 35,
+   "ne": "राजधोव",
+   "en": "Rajdhov",
+   "variants": [
+    "Rajdhob",
+    "Rajdhow"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 36,
+   "ne": "वाल्मीकि",
+   "en": "Valmiki",
+   "variants": [
+    "Balmiki",
+    "Walmiki"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 37,
+   "ne": "वैठा",
+   "en": "Baitha",
+   "variants": [
+    "Waitha",
+    "Vaitha"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 38,
+   "ne": "शाकी",
+   "en": "Shaki",
+   "variants": [
+    "Saki"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 39,
+   "ne": "सम्धी",
+   "en": "Samdhi",
+   "variants": [
+    "Samdhee"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 40,
+   "ne": "साफी",
+   "en": "Safi",
+   "variants": [
+    "Saafi"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dhobi",
+   "community_ne": "धोबी",
+   "community_number": 6,
+   "serial": 41,
+   "ne": "हिन्दु",
+   "en": "Hindu",
+   "variants": [
+    "Hindoo"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Batar",
+   "community_ne": "बाँतर",
+   "community_number": 7,
+   "serial": 1,
+   "ne": "उराउ",
+   "en": "Urau",
+   "variants": [
+    "Uraon",
+    "Uraw"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Batar",
+   "community_ne": "बाँतर",
+   "community_number": 7,
+   "serial": 2,
+   "ne": "ढोकेवाज",
+   "en": "Dhokebaj",
+   "variants": [
+    "Dhokewaj",
+    "Dhokebaaj"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Batar",
+   "community_ne": "बाँतर",
+   "community_number": 7,
+   "serial": 3,
+   "ne": "धोकेवाल",
+   "en": "Dhokewal",
+   "variants": [
+    "Dhokebal"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Batar",
+   "community_ne": "बाँतर",
+   "community_number": 7,
+   "serial": 4,
+   "ne": "बाँट",
+   "en": "Bant",
+   "variants": [
+    "Baant"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Batar",
+   "community_ne": "बाँतर",
+   "community_number": 7,
+   "serial": 5,
+   "ne": "बाँतर",
+   "en": "Bantar",
+   "variants": [
+    "Baantar"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Batar",
+   "community_ne": "बाँतर",
+   "community_number": 7,
+   "serial": 6,
+   "ne": "महती",
+   "en": "Mahati",
+   "variants": [
+    "Mahti"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Batar",
+   "community_ne": "बाँतर",
+   "community_number": 7,
+   "serial": 7,
+   "ne": "माइती",
+   "en": "Maiti",
+   "variants": [
+    "Maity"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Batar",
+   "community_ne": "बाँतर",
+   "community_number": 7,
+   "serial": 8,
+   "ne": "माझी",
+   "en": "Majhi",
+   "variants": [
+    "Manjhi",
+    "Maajhi"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Batar",
+   "community_ne": "बाँतर",
+   "community_number": 7,
+   "serial": 9,
+   "ne": "सरदार",
+   "en": "Sardar",
+   "variants": [
+    "Sardaar"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Kori",
+   "community_ne": "कोरी",
+   "community_number": 8,
+   "serial": 1,
+   "ne": "आजाद",
+   "en": "Azad",
+   "variants": [
+    "Ajad",
+    "Aajad"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Kori",
+   "community_ne": "कोरी",
+   "community_number": 8,
+   "serial": 2,
+   "ne": "आर्य",
+   "en": "Arya",
+   "variants": [
+    "Aarya"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Kori",
+   "community_ne": "कोरी",
+   "community_number": 8,
+   "serial": 3,
+   "ne": "कपुर",
+   "en": "Kapur",
+   "variants": [
+    "Kapoor"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Kori",
+   "community_ne": "कोरी",
+   "community_number": 8,
+   "serial": 4,
+   "ne": "कुरील",
+   "en": "Kuril",
+   "variants": [
+    "Kureel"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Kori",
+   "community_ne": "कोरी",
+   "community_number": 8,
+   "serial": 5,
+   "ne": "कोरी",
+   "en": "Kori",
+   "variants": [
+    "Koree"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Kori",
+   "community_ne": "कोरी",
+   "community_number": 8,
+   "serial": 6,
+   "ne": "कोली",
+   "en": "Koli",
+   "variants": [
+    "Kolee"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Kori",
+   "community_ne": "कोरी",
+   "community_number": 8,
+   "serial": 7,
+   "ne": "दास",
+   "en": "Das",
+   "variants": [
+    "Dash",
+    "Daas"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Kori",
+   "community_ne": "कोरी",
+   "community_number": 8,
+   "serial": 8,
+   "ne": "निगम",
+   "en": "Nigam",
+   "variants": []
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Kori",
+   "community_ne": "कोरी",
+   "community_number": 8,
+   "serial": 9,
+   "ne": "विश्वास",
+   "en": "Biswas",
+   "variants": [
+    "Bishwas",
+    "Vishwas",
+    "Biswash"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dom",
+   "community_ne": "डोम",
+   "community_number": 9,
+   "serial": 1,
+   "ne": "अघोरी",
+   "en": "Aghori",
+   "variants": []
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dom",
+   "community_ne": "डोम",
+   "community_number": 9,
+   "serial": 2,
+   "ne": "गुसराम",
+   "en": "Gusram",
+   "variants": [
+    "Gusaram"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dom",
+   "community_ne": "डोम",
+   "community_number": 9,
+   "serial": 3,
+   "ne": "डाफली",
+   "en": "Dafali",
+   "variants": [
+    "Daphali",
+    "Dafli"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dom",
+   "community_ne": "डोम",
+   "community_number": 9,
+   "serial": 4,
+   "ne": "डोम",
+   "en": "Dom",
+   "variants": [
+    "Dome"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dom",
+   "community_ne": "डोम",
+   "community_number": 9,
+   "serial": 5,
+   "ne": "धनकार",
+   "en": "Dhankar",
+   "variants": [
+    "Dhanakar"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dom",
+   "community_ne": "डोम",
+   "community_number": 9,
+   "serial": 6,
+   "ne": "धरिकार",
+   "en": "Dharikar",
+   "variants": [
+    "Dharikaar"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dom",
+   "community_ne": "डोम",
+   "community_number": 9,
+   "serial": 7,
+   "ne": "बाँसफोर",
+   "en": "Bansfor",
+   "variants": [
+    "Banshfor",
+    "Bansphor"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dom",
+   "community_ne": "डोम",
+   "community_number": 9,
+   "serial": 8,
+   "ne": "बांसकोर",
+   "en": "Banskor",
+   "variants": [
+    "Banshkor"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dom",
+   "community_ne": "डोम",
+   "community_number": 9,
+   "serial": 9,
+   "ne": "बाल्मिकी",
+   "en": "Balmiki",
+   "variants": [
+    "Valmiki",
+    "Walmiki"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dom",
+   "community_ne": "डोम",
+   "community_number": 9,
+   "serial": 10,
+   "ne": "बास्फोर",
+   "en": "Basfor",
+   "variants": [
+    "Basphor",
+    "Bansfor"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dom",
+   "community_ne": "डोम",
+   "community_number": 9,
+   "serial": 11,
+   "ne": "भँगी",
+   "en": "Bhangi",
+   "variants": [
+    "Bhangee"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dom",
+   "community_ne": "डोम",
+   "community_number": 9,
+   "serial": 12,
+   "ne": "मरिक",
+   "en": "Marik",
+   "variants": [
+    "Mareek"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dom",
+   "community_ne": "डोम",
+   "community_number": 9,
+   "serial": 13,
+   "ne": "मल्लि",
+   "en": "Malli",
+   "variants": [
+    "Mallee"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dom",
+   "community_ne": "डोम",
+   "community_number": 9,
+   "serial": 14,
+   "ne": "मल्लिक",
+   "en": "Mallik",
+   "variants": [
+    "Malik",
+    "Mallick"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dom",
+   "community_ne": "डोम",
+   "community_number": 9,
+   "serial": 15,
+   "ne": "महिल",
+   "en": "Mahil",
+   "variants": [
+    "Maheel"
+   ]
+  },
+  {
+   "pdf_page": 9,
+   "gazette_page": 12,
+   "region": "Madhesi Dalit",
+   "region_ne": "(ख) मधेशी दलित समुदायले प्रयोग गर्ने थरहरूको सूची",
+   "community": "Dom",
+   "community_ne": "डोम",
+   "community_number": 9,
+   "serial": 16,
+   "ne": "हेला",
+   "en": "Hela",
+   "variants": [
+    "Helaa"
+   ]
+  }
+ ],
+ "uncertain": [
+  {
+   "pdf_page": 7,
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "serial": 7,
+   "ne": "उभए",
+   "reason": "Unusual name; reading उभए is fairly clear but unfamiliar"
+  },
+  {
+   "pdf_page": 7,
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "serial": 116,
+   "ne": "बि.शि",
+   "reason": "Abbreviation; romanized as BK (Bishwakarma initials) by interpretation; ब vs व inferred from alphabetical position"
+  },
+  {
+   "pdf_page": 7,
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "serial": 117,
+   "ne": "बिएल",
+   "reason": "Likely initials 'B.L.'; romanization is an interpretation"
+  },
+  {
+   "pdf_page": 8,
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "serial": 179,
+   "ne": "वराल",
+   "reason": "ब vs व indistinguishable at scan resolution; व chosen because entries 179-188 sit in the व alphabetical block after ल (बराल already at 109). Same applies to 180 वर्मा, 181 वाग्ले, 182 वास्ताकोटी, 183 वि.शी, 184 वि.सि, 185 विटालु, 186 विष्ट, 187 वैजु, 188 वैश्य"
+  },
+  {
+   "pdf_page": 8,
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "serial": 184,
+   "ne": "वि.सि",
+   "reason": "Abbreviation; romanized as BC by interpretation"
+  },
+  {
+   "pdf_page": 8,
+   "community": "Hill Dalit surnames shared with non-Dalits",
+   "serial": 156,
+   "ne": "राजवंशी",
+   "reason": "व vs ब in वंशी not visually certain (could be राजबंशी)"
+  },
+  {
+   "pdf_page": 8,
+   "community": "Chamar",
+   "serial": 20,
+   "ne": "रञ्जन",
+   "reason": "Conjunct read as ञ्ज (distinct from 19 रंजन); small glyph"
+  },
+  {
+   "pdf_page": 8,
+   "community": "Chamar",
+   "serial": 11,
+   "ne": "नागबंशी",
+   "reason": "ब vs व not visually certain (could be नागवंशी)"
+  },
+  {
+   "pdf_page": 8,
+   "community": "Chamar",
+   "serial": 29,
+   "ne": "विश्वास",
+   "reason": "ब/व: व chosen from alphabetical position (after ल, before स); could be printed बिश्वास. Same for Kori 9"
+  },
+  {
+   "pdf_page": 8,
+   "community": "Musahar",
+   "serial": 3,
+   "ne": "ऋषिबंशी",
+   "reason": "ब vs व not visually certain (could be ऋषिवंशी)"
+  },
+  {
+   "pdf_page": 8,
+   "community": "Musahar",
+   "serial": 5,
+   "ne": "ढोलबाजा",
+   "reason": "ब vs व not visually certain (could be ढोलवाजा)"
+  },
+  {
+   "pdf_page": 8,
+   "community": "Musahar",
+   "serial": 14,
+   "ne": "वनवासी",
+   "reason": "Glyph looks like ब but alphabetical position (after रिखिकुल, before सदा) implies व; could be printed बनवासी"
+  },
+  {
+   "pdf_page": 8,
+   "community": "Musahar",
+   "serial": 4,
+   "ne": "कहरिँया",
+   "reason": "Chandrabindu placement over रि uncertain"
+  },
+  {
+   "pdf_page": 9,
+   "community": "Dhobi",
+   "serial": 16,
+   "ne": "धोबी",
+   "reason": "ब vs व (धोवी) uncertain; heading spelled the same way"
+  },
+  {
+   "pdf_page": 9,
+   "community": "Dhobi",
+   "serial": 25,
+   "ne": "मङ्गी",
+   "reason": "Read as मङ्गी (distinct from 23 मंगी); ligature small"
+  },
+  {
+   "pdf_page": 9,
+   "community": "Dhobi",
+   "serial": 31,
+   "ne": "रत्ना",
+   "reason": "Conjunct could be त्न or ज्ञ (रज्ञा); read as रत्ना"
+  },
+  {
+   "pdf_page": 9,
+   "community": "Dhobi",
+   "serial": 37,
+   "ne": "वैठा",
+   "reason": "व inferred from alphabetical position after वाल्मीकि (22 is बैठा)"
+  },
+  {
+   "pdf_page": 9,
+   "community": "Batar",
+   "serial": 2,
+   "ne": "ढोकेवाज",
+   "reason": "व vs ब in वाज uncertain (ढोकेबाज likely meaning)"
+  }
+ ]
+}
